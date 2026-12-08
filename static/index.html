@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RNA Identity Graph Pilot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/styles.css?v=10">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>RNA Identity Graph</h1>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-panel">
+      <label for="querySelect">Pilot query ID</label>
+      <div class="search-row">
+        <select id="querySelect" class="sr-only" tabindex="-1" aria-hidden="true"></select>
+        <div id="queryDropdown" class="query-dropdown">
+          <button type="button" id="dropdownTrigger" class="dropdown-trigger" aria-haspopup="listbox" aria-expanded="false">
+            <span id="dropdownLabel">Loading…</span><span class="dropdown-caret">▾</span>
+          </button>
+          <div id="dropdownMenu" class="dropdown-menu" role="listbox" hidden></div>
+        </div>
+        <button id="searchButton">Search</button>
+      </div>
+      <p id="testCase" class="muted"></p>
+    </section>
+
+    <section id="statusCards" class="status-grid" aria-label="Resolution status"></section>
+    <section id="warnings" class="warnings" hidden></section>
+
+    <section class="workspace">
+      <div class="panel graph-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">RELATIONSHIPS</p><h2>Relationship graph</h2></div>
+          <div class="legend">
+            <span><i class="entity"></i>Entity</span><span><i class="locus"></i>Locus</span>
+            <span><i class="family"></i>Family</span><span><i class="class"></i>Class</span>
+          </div>
+        </div>
+        <div class="graph-stage">
+          <div id="graph" role="img" aria-label="RNA identity graph"></div>
+          <div class="graph-toolbar" role="toolbar" aria-label="Graph controls">
+            <button type="button" data-action="zoom-in" title="Zoom in">+</button>
+            <button type="button" data-action="zoom-out" title="Zoom out">−</button>
+          </div>
+          <div class="edge-legend">
+            <span><i class="e-located"></i>located_at</span><span><i class="e-member"></i>member_of</span>
+            <span><i class="e-derived"></i>derived_from</span><span><i class="e-overlaps"></i>overlaps</span>
+          </div>
+          <div class="graph-hint">Scroll to zoom · drag to pan · hover to trace · click for details</div>
+        </div>
+      </div>
+
+      <aside class="panel detail-panel">
+        <p class="eyebrow">SELECTED NODE</p>
+        <div id="nodeDetail"><p class="muted">Select a graph node to view its details.</p></div>
+      </aside>
+    </section>
+
+    <section class="panel evidence-panel">
+      <div class="panel-heading"><div><h2>Relationships and evidence</h2></div><span id="edgeCount" class="table-count"></span></div>
+      <div class="table-wrap"><table><thead><tr><th>From</th><th>Edge</th><th>To</th><th>Evidence</th></tr></thead><tbody id="edgeRows"></tbody></table></div>
+    </section>
+
+    <section class="panel glossary-panel" aria-label="Source basis and evidence type reference">
+      <div class="glossary-grid">
+        <div class="glossary-block">
+          <p class="eyebrow">Source Basis</p>
+          <ul class="glossary-list">
+            <li><span class="prov-pill">Database</span> <span class="g-line solid"></span> Explicitly stated in the source database</li>
+            <li><span class="prov-pill computed">Computed</span> <span class="g-line dashed"></span> Inferred by sequence match or coordinate overlap</li>
+            <li><span class="prov-pill curated">Literature</span> <span class="g-line dotted"></span> Supported by published paper or historical record</li>
+          </ul>
+        </div>
+        <div class="glossary-block">
+          <p class="eyebrow">Evidence Type</p>
+          <div class="glossary-pills">
+            <span><b>Database stated</b> · Explicitly stated in source database</span>
+            <span><b>Exact sequence match</b> · Sequence-verified tRF parent</span>
+            <span><b>Calculated from coordinates</b> · Genomic locus overlap</span>
+            <span><b>Literature / Historical</b> · Published paper or deprecated note</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span class="muted">Deterministic rule-based identity resolution · GRCh38</span>
+      <a class="footer-link" href="/rules">Learn more about the 4 linking rules →</a>
+    </footer>
+  </main>
+  <script src="/static/vendor/cytoscape.min.js?v=3.30.2"></script>
+  <script src="/static/app.js?v=22"></script>
+</body>
+</html>
+

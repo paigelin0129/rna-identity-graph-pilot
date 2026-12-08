@@ -1,0 +1,125 @@
+pilot_code	query_id	resolution_level	resolution_status	match_type	candidate_count	candidate_nodes
+M1	hsa-miR-21-5p	entity	unique	exact	1	ENT:d756582054416f2ee642c29499f47263
+M1	hsa-miR-21-5p	locus	unique	exact	1	LOC:GRCh38:chr17:59841265-59841337:+
+M1	hsa-miR-21-5p	family	unique	exact	1	RF00658
+M1	hsa-miR-21-5p	class	unique	exact	1	CLASS:miRNA
+M2	hsa-miR-21-3p	entity	unique	exact	1	ENT:b28e649898792e91e7fced22caec8052
+M2	hsa-miR-21-3p	locus	unique	exact	1	LOC:GRCh38:chr17:59841265-59841337:+
+M2	hsa-miR-21-3p	family	unique	exact	1	RF00658
+M2	hsa-miR-21-3p	class	unique	exact	1	CLASS:miRNA
+M3	hsa-mir-21	entity	unique	exact	1	ENT:d028b647b1fa787b0c3360c9ef01054a
+M3	hsa-mir-21	locus	unique	exact	1	LOC:GRCh38:chr17:59841265-59841337:+
+M3	hsa-mir-21	family	unique	exact	1	RF00658
+M3	hsa-mir-21	class	unique	exact	1	CLASS:miRNA
+M4	hsa-let-7a-5p	entity	unique	exact	1	ENT:db572b223186b5235717611349648129
+M4	hsa-let-7a-5p	locus	ambiguous	exact	3	LOC:GRCh38:chr11:122146521-122146593:- | LOC:GRCh38:chr22:46112748-46112822:+ | LOC:GRCh38:chr9:94175956-94176036:+
+M4	hsa-let-7a-5p	family	unique	exact	1	RF00027
+M4	hsa-let-7a-5p	class	unique	exact	1	CLASS:miRNA
+M5	hsa-let-7c-5p	entity	unique	exact	1	ENT:f27d4ca52d46729decf5dc01a45a11d5
+M5	hsa-let-7c-5p	locus	unique	exact	1	LOC:GRCh38:chr21:16539827-16539911:+
+M5	hsa-let-7c-5p	family	unique	exact	1	RF00027
+M5	hsa-let-7c-5p	class	unique	exact	1	CLASS:miRNA
+M6	hsa-miR-4286	entity	unique	exact	1	ENT:50ff8186605351ff267b58b9335dabd3
+M6	hsa-miR-4286	locus	ambiguous	exact	2	LOC:GRCh38:chr6:144216546-144216629:+ | LOC:GRCh38:chr8:10666977-10667070:+
+M6	hsa-miR-4286	family	unique	exact	1	FAMILY:tRNA:Leu:TAA
+M6	hsa-miR-4286	class	ambiguous	exact	2	CLASS:miRNA | CLASS:tRF
+M7	hsa-miR-1291	entity	unique	exact	1	ENT:4807633457dd564579a0d5766e8376ce
+M7	hsa-miR-1291	locus	unique	exact	1	LOC:GRCh38:chr12:48654443-48654530:-
+M7	hsa-miR-1291	family	unique	exact	1	RF00410
+M7	hsa-miR-1291	class	unique	exact	1	CLASS:miRNA
+M8	hsa-miR-1274a	entity	unique	fuzzy F3; F4	1	ENT:c6910069653dd668f93cef53fe895d69
+M8	hsa-miR-1274a	locus	ambiguous	fuzzy F3; F4	3	LOC:GRCh38:chr11:122559946-122560019:+ | LOC:GRCh38:chr6:27591813-27591886:- | LOC:GRCh38:chr6:28747743-28747816:+
+M8	hsa-miR-1274a	family	unique	fuzzy F3; F4	1	FAMILY:tRNA:Lys:TTT
+M8	hsa-miR-1274a	class	ambiguous	fuzzy F3; F4	2	CLASS:miRNA | CLASS:tRF
+N1	RNU1-1	entity	unique	exact	1	ENT:8299ad398446f4b10c7b61ccc304b6b9
+N1	RNU1-1	locus	unique	exact	1	LOC:GRCh38:chr1:16514121-16514285:-
+N1	RNU1-1	family	unique	exact	1	RF00003
+N1	RNU1-1	class	unique	exact	1	CLASS:snRNA
+N2	RNU2-1	entity	unique	exact	1	ENT:d4e5039c798fb7c28fb8e846b9fabdf5
+N2	RNU2-1	locus	unique	exact	1	LOC:GRCh38:chr17:43233789-43233977:-
+N2	RNU2-1	family	unique	exact	1	RF00004
+N2	RNU2-1	class	unique	exact	1	CLASS:snRNA
+N3	RNU6-1	entity	ambiguous	exact	2	ENT:9915c1b52217f2996324ab9e9a74f94d | ENT:e2895f7a854c20733902bf1987e69062
+N3	RNU6-1	locus	unique	exact	1	LOC:GRCh38:chr15:67839938-67840045:-
+N3	RNU6-1	family	unique	exact	1	RF00026
+N3	RNU6-1	class	unique	exact	1	CLASS:snRNA
+N4	URS00005D84C5	entity	unique	exact	1	ENT:94ebd3b4865fc426944865ba76d3bc52
+N4	URS00005D84C5	locus	ambiguous	exact	2	LOC:GRCh38:chr12:120291759-120291903:- | LOC:GRCh38:chr12:120293093-120293237:-
+N4	URS00005D84C5	family	unique	exact	1	RF00015
+N4	URS00005D84C5	class	unique	exact	1	CLASS:snRNA
+N5	URS00006B0107	entity	unique	exact	1	ENT:f1751e6b107aa5c944da23641a150354
+N5	URS00006B0107	locus	unique	exact	1	LOC:GRCh38:chrY:5019075-5019266:+
+N5	URS00006B0107	family	unique	exact	1	RF00004
+N5	URS00006B0107	class	unique	exact	1	CLASS:snRNA
+N6	RNU4ATAC	entity	unique	exact	1	ENT:3508eccc0ac006a5f21139271f0543b4
+N6	RNU4ATAC	locus	unique	exact	1	LOC:GRCh38:chr2:121530879-121531009:+
+N6	RNU4ATAC	family	unique	exact	1	RF00618
+N6	RNU4ATAC	class	unique	exact	1	CLASS:snRNA
+P1	piR-35953	entity	unique	exact	1	ENT:b1f4da14dcee1f3bf58d346f4d3f5765
+P1	piR-35953	locus	unique	exact	1	LOC:GRCh38:chr19:49491174-49491200:+
+P1	piR-35953	family	unmappable	exact	0	
+P1	piR-35953	class	unique	exact	1	CLASS:piRNA
+P2	piR-35545	entity	unique	exact	1	ENT:7040fbcbf2733515a7c2b96496a4b4a4
+P2	piR-35545	locus	ambiguous	exact	2	LOC:GRCh38:chr20:49100428-49100455:+ | LOC:GRCh38:chr3:15806480-15806508:-
+P2	piR-35545	family	unmappable	exact	0	
+P2	piR-35545	class	unique	exact	1	CLASS:piRNA
+P3	piR-651	entity	ambiguous	fuzzy F6	3	ENT:bab0a18d251232411daa9bbfbd7f7640 | ENT:5ce1303379578a18572c53972ff3a7df | ENT:e7b2e1c78d7a08c1d883ad111b0f049c
+P3	piR-651	locus	ambiguous	fuzzy F6	12	LOC:GRCh38:chr15:22775434-22775462:+ | LOC:GRCh38:chr2:229180937-229180966:- | LOC:GRCh38:chr21:8216549-8216578:+ | LOC:GRCh38:chr21:8260778-8260807:+ | LOC:GRCh38:chr21:8399583-8399612:+ | LOC:GRCh38:chr21:8443818-8443847:+ | LOC:GRCh38:chr5:71851018-71851047:+ | LOC:GRCh38:chrGL000220.1:116020-116049:+ | LOC:GRCh38:chrGL000220.1:159992-160021:+ | LOC:GRCh38:chrKI270733.1:132875-132904:+ | LOC:GRCh38:chrKI270733.1:177954-177983:+ | LOC:GRCh38:chr15:51288206-51288232:-
+P3	piR-651	family	unmappable	fuzzy F6	0	
+P3	piR-651	class	unique	fuzzy F6	1	CLASS:piRNA
+P4	piR-823	entity	ambiguous	fuzzy F6	3	ENT:41ca4ab57e3a53fa64cbbae26a030dae | ENT:d895f16c4ce009e8e2fdd81ddf64ee9f | ENT:0d6beafbf03914a7ad10b0a0a1f7b1a1
+P4	piR-823	locus	ambiguous	fuzzy F6	4	LOC:GRCh38:chr19:34814021-34814051:- | LOC:GRCh38:chr16:34410702-34410730:+ | LOC:GRCh38:chr16:35001096-35001124:- | LOC:GRCh38:chr19:57960994-57961026:+
+P4	piR-823	family	unmappable	fuzzy F6	0	
+P4	piR-823	class	unique	fuzzy F6	1	CLASS:piRNA
+S1	SNORD3A	entity	ambiguous	exact	2	ENT:f98e395e816372f4b5a814213381d2fa | ENT:157bc2a6fd815ea6e63a873bd648662e
+S1	SNORD3A	locus	unique	exact	1	LOC:GRCh38:chr17:19188015-19188714:+
+S1	SNORD3A	family	unique	exact	1	RF00012
+S1	SNORD3A	class	unique	exact	1	CLASS:snoRNA
+S2	SNORA73A	entity	ambiguous	exact	2	ENT:b7fa4891b427e54f7ea479b98693a49c | ENT:540cc15ecc755d892f2bad3d10388338
+S2	SNORA73A	locus	unique	exact	1	LOC:GRCh38:chr1:28507365-28507571:+
+S2	SNORA73A	family	unique	exact	1	RF00045
+S2	SNORA73A	class	unique	exact	1	CLASS:snoRNA
+S3	URS0000626424	entity	unique	exact	1	ENT:3a7db4198b7bccacf3a79c9f97e09209
+S3	URS0000626424	locus	unmappable	exact	0	
+S3	URS0000626424	family	unique	exact	1	RF00273
+S3	URS0000626424	class	unique	exact	1	CLASS:snoRNA
+S4	URS000062BB2C	entity	unique	exact	1	ENT:f9fa9faa948306b3d09014ef5b034e37
+S4	URS000062BB2C	locus	unique	exact	1	LOC:GRCh38:chr7:132753022-132753126:+
+S4	URS000062BB2C	family	unique	exact	1	RF00218
+S4	URS000062BB2C	class	unique	exact	1	CLASS:snoRNA
+S5	SNORD118	entity	ambiguous	exact	3	ENT:51ad7bb461cc804202c84884418bb4d9 | ENT:e0b4e0c330b1deb34b6ac9a7b314d393 | ENT:e8c0486009ac77e699b5c347b75c8d80
+S5	SNORD118	locus	unique	exact	1	LOC:GRCh38:chr17:8173451-8173588:-
+S5	SNORD118	family	unique	exact	1	RF00096
+S5	SNORD118	class	unique	exact	1	CLASS:snoRNA
+T1	tRF-17-MLQHWU3	entity	unique	exact	1	ENT:32f89341a5432434e6ed4fc44b68f48c
+T1	tRF-17-MLQHWU3	locus	ambiguous	exact	5	LOC:GRCh38:chr12:98504251-98504323:+ | LOC:GRCh38:chr17:8186357-8186429:+ | LOC:GRCh38:chr17:8220868-8220940:- | LOC:GRCh38:chr6:26319101-26319173:- | LOC:GRCh38:chr6:26331443-26331515:-
+T1	tRF-17-MLQHWU3	family	unique	exact	1	FAMILY:tRNA:Trp:CCA
+T1	tRF-17-MLQHWU3	class	unique	exact	1	CLASS:tRF
+T2	tRF-20-9MVH7P59	entity	unique	exact	1	ENT:64ccbc765aac938ee93f02bb7cd7e910
+T2	tRF-20-9MVH7P59	locus	ambiguous	exact	4	LOC:GRCh38:chr13:41060737-41060809:- | LOC:GRCh38:chr13:44917926-44917998:- | LOC:GRCh38:chr15:26082233-26082305:- | LOC:GRCh38:chr2:130337127-130337199:-
+T2	tRF-20-9MVH7P59	family	unique	exact	1	FAMILY:tRNA:Glu:TTC
+T2	tRF-20-9MVH7P59	class	unique	exact	1	CLASS:tRF
+T3	tRF-31-PNR8YP9LON4VD	entity	unique	exact	1	ENT:b276bb38f32e8fabfe3b1ce8ddfe8d27
+T3	tRF-31-PNR8YP9LON4VD	locus	ambiguous	exact	10	LOC:GRCh38:chr16:70778210-70778281:- | LOC:GRCh38:chr16:70779038-70779109:- | LOC:GRCh38:chr16:70788693-70788764:+ | LOC:GRCh38:chr16:70789506-70789577:+ | LOC:GRCh38:chr17:8125745-8125816:+ | LOC:GRCh38:chr1:161523846-161523917:- | LOC:GRCh38:chr1:16545938-16546009:- | LOC:GRCh38:chr1:16861920-16861991:+ | LOC:GRCh38:chr2:156401146-156401217:- | LOC:GRCh38:chr6:27902907-27902978:-
+T3	tRF-31-PNR8YP9LON4VD	family	ambiguous	exact	2	FAMILY:tRNA:Gly:CCC | FAMILY:tRNA:Gly:GCC
+T3	tRF-31-PNR8YP9LON4VD	class	unique	exact	1	CLASS:tRF
+T4	tRF-30-PNR8YP9LON4V	entity	unique	exact	1	ENT:63472c72af8723e06f057471e3c1d9ad
+T4	tRF-30-PNR8YP9LON4V	locus	ambiguous	exact	10	LOC:GRCh38:chr16:70778210-70778281:- | LOC:GRCh38:chr16:70779038-70779109:- | LOC:GRCh38:chr16:70788693-70788764:+ | LOC:GRCh38:chr16:70789506-70789577:+ | LOC:GRCh38:chr17:8125745-8125816:+ | LOC:GRCh38:chr1:161523846-161523917:- | LOC:GRCh38:chr1:16545938-16546009:- | LOC:GRCh38:chr1:16861920-16861991:+ | LOC:GRCh38:chr2:156401146-156401217:- | LOC:GRCh38:chr6:27902907-27902978:-
+T4	tRF-30-PNR8YP9LON4V	family	ambiguous	exact	2	FAMILY:tRNA:Gly:CCC | FAMILY:tRNA:Gly:GCC
+T4	tRF-30-PNR8YP9LON4V	class	unique	exact	1	CLASS:tRF
+T5	tRF-17-BBSQ6KJ	entity	unique	exact	1	ENT:1ee4232c5cd0f35df903e4258731b3bb
+T5	tRF-17-BBSQ6KJ	locus	ambiguous	exact	2	LOC:GRCh38:chr1:632616-632685:- | LOC:GRCh38:chrM:7445-7514:-
+T5	tRF-17-BBSQ6KJ	family	ambiguous	exact	2	FAMILY:tRNA:Ser:TGA | RF00005
+T5	tRF-17-BBSQ6KJ	class	unique	exact	1	CLASS:tRF
+T6	tRF-32-79MP9P9MH57SJ	entity	unique	exact	1	ENT:0382bc04ef738fec1731b83f83877e86
+T6	tRF-32-79MP9P9MH57SJ	locus	unique	exact	1	LOC:GRCh38:chr5:181188415-181188488:-
+T6	tRF-32-79MP9P9MH57SJ	family	unique	exact	1	FAMILY:tRNA:Val:AAC
+T6	tRF-32-79MP9P9MH57SJ	class	ambiguous	exact	2	CLASS:piRNA | CLASS:tRF
+T7	tRF-3019a	entity	unique	fuzzy F4	1	ENT:584cc8c8ab04cff8036f4740865611b4
+T7	tRF-3019a	locus	unique	fuzzy F4	1	LOC:GRCh38:chr6:28795963-28796035:-
+T7	tRF-3019a	family	unique	fuzzy F4	1	FAMILY:tRNA:Ala:AGC
+T7	tRF-3019a	class	unique	fuzzy F4	1	CLASS:tRF
+T8	tRNA-Gly-GCC-1-1	entity	unique	exact	1	ENT:e5a200b66791d0ab55b6d672e0f61476
+T8	tRNA-Gly-GCC-1-1	locus	unique	exact	1	LOC:GRCh38:chr1:161443303-161443374:+
+T8	tRNA-Gly-GCC-1-1	family	ambiguous	exact	2	FAMILY:tRNA:Gly:GCC | RF00005
+T8	tRNA-Gly-GCC-1-1	class	unique	exact	1	CLASS:tRNA

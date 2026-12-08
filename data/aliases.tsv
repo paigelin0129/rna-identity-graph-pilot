@@ -1,0 +1,493 @@
+alias	node_id	match_type	source	link_evidence	in_scope	target_locus_type
+5'-tRF-Gly-GCC	ENT:020a65723cd8ffc66325a0510cd792b5	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:0336fd9ae132dbe56a60348a2705212f	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:059103fd085d157166799b8ca406dd3d	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:06968e613c43a08b589f7161cf2fe196	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:0a92e2848a959b150e95d82fffe85153	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:0cb201eb31a568ed186e20ed861c93b2	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:0d5f6824a3f53006f4bf8bd883f85cf9	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:10680681d50aa70ef538d47eb6fc3ca7	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:1b1c76641163f35fca4957b46149f852	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:1bb83cd5778159de14da64d6c0efb50b	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:1c94653ed937a82d79c14a2116fc602e	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:20456ca4d86cdad08118c7bf9f9ed33a	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:2095c41fefc626ef978af920a2416f41	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:2211db1436920c240628df0974f67307	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:233c1e2b9e49a1be95f949a7c448df20	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:25d6ebc7b61a1a049d3598816c4b7df0	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:25ffcf393bc8d16893d2b5d4f5eccaa3	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:26c7f8f402bbe26157faa6f68d96aef2	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:28e610fd43241e360af265686ce10c74	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:2f5ff59623974af9170bcab151aaa665	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:3008cbecdc9cdf785177da6a092ce9d4	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:33770c8e8b2f4abdeff18f45e98fd960	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:3ac430569476cdb15683cdf5679fa999	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:3ae85e079e499dbc66f61d85d0c04489	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:419f8230e2373d6acf1be50a49f5a136	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:42785e8aa5e658f2730890f330aa3b31	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:4c4dcf47d8623b134b2a2035d77aad1c	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:4eab3c44b55b70b9b2e0039c959827b0	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:5219404460c591ecfdfe52fa992e2de8	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:535cd19bff9083c3be4484611565c5c8	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:544636aafddebda214d094f88bb758fd	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:55e57ea323538e87ec66d5e71731de38	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:55fa8897e819c3924b0cb1b8e461dd3e	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:5897c751b07fae351945f66bd4192c92	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:5a97870627a77857486815701f4c07e0	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:5ee533d5058652546f102031fb71101e	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:60d074ac0da417aa515d764a3f3ee7ab	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:62c91e9c9718e1213082644d4ac65dee	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:63472c72af8723e06f057471e3c1d9ad	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:6f6aa3801d15b8a1f715ae24196499e4	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:71d15ae066bda61e747f3331c6a56106	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:72f9984fb0146ea25c06044d9c65c5be	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:743f700a6e86e0636db2ef1ca8cc64cc	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:7636761144377649432145f30888f246	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:76ccce63e391ec32aa3d9901eb7c0ffa	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:798efbfab4a9ea2b6006937600fba87b	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:7c2105e83a7b869e32b3f1bdac9c3594	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:7f02fa35135ec18c576f44519b93f943	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:83aa1c13a8496505bded21ade222db3b	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:84c6d46de3694ed7e3147f3c328f9593	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:84d443a7f98b13f736b866eb957aa98d	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:85ed0d118e41f7e44a322745bd0e2994	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:88871d14a7e43c7aa17f1d56d9aa2b1d	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:8a1186115c730b7d4bbed083dde8b49e	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:8bc0051f9b3af5f067a59faa1b0c2d42	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:8ca6ab3130ab562f44e0f822869b03de	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:94c2225cfb2eba4eacca94deca1071fc	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:95af668fb84f08d029b4d71b9b1d48a9	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:9737896740e57cf6a6c60b72551d3ae2	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:9857f98a35c4960bea0fc4990f761df9	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:98a356477c0394341544172f29eead18	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:a0ba4aa40d7a1365957119261360e487	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:a0f9dde6db60c6d5b12eef1aef7c8b4b	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:a3898bf5b742d79227db2034eed58c41	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:a5df6f774c4d723295cc5e33a876895c	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:a89447f528e33960d4fb6d1c6791b3fe	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:a898c37f18d2066dfbcec4dccd23e4a0	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:abe427b4b075c21154c51ca3a553f527	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:ac27d78eb7a2e1be841ce921287779b3	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:acae1cc8276c7868682e26a1610093af	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:ad55c71e85f5267b14af923dfe27e3ef	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:ae86e33dbcc313747cc879051a27b306	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:b0e9cba0e4f9bb19394b431d70e790cf	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:b22e8823e8deb7bc27e6bf7447ec2e27	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:b276bb38f32e8fabfe3b1ce8ddfe8d27	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:b4c82b6603138e30beb6337d5044b4a0	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:b7d7857000e429a5c448bd9741e7e4c2	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:b8833d6e400d0078e5f44fa5e285bd5f	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:bb50f65f6f0f10cd193f4d79b768264e	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:bc1f8e1936e951a8b74f72d04cecbb13	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:bd8485e28528366111ab82b2c40f1d64	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:bdb05b654d19a57b138a33a0406cbcda	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:c38121f539953b823cf429a1fd164a77	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:c5a4b4d6c9a6c3df0c068eb7917cb54e	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:c69746a8dad8cae6bcb636afa5cd1e08	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:c87001ee8d739e72036b0a11e9878a4b	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:c882e90558fe3d631c5931bf08c1a200	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:c95678027b13de7f910b21fe7c562716	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:cc97a7d780b37438e1e68232664cf453	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:cd9ed02cca01925db362d6d69220c4fb	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:cf2ce07e7c61b8e0cb7f01a3be874c5f	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:d1e416a18af99cf924fa83f348e4e69a	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:d4e1d2c85902750f765a986bc19b6685	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:d74b8c92b8624285136edbe7b4e2a840	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:d7f9122a44a49ae73a5f2fdf1093b7d6	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:d99c1bc377364b49cd130a06706e5b9c	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:db4fb95ebbbfcefd2c198ef8581ffdb2	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:db7971702dc820177fbe02890f95d625	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:dd2e7cd472757344ef80778446925906	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:df99edfb4a60a14f5db07babaa8dd664	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:e00e25d9ffc02bb2779c580830c1d2a1	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:e02cfd814ab0d6276bc8cb2421089d91	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:e3370b55d889b7329cda4122f02ed10b	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:e54a87b486b20f5f5d9fc1697aa2fce4	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:e5c9e5890b5563ddd98fe3ddd3491ef5	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:e818c76769781f2bbca2063adc178251	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:ebf6472c9456cdcb9f69ada1a1fb690f	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:ecdf58867aa185a64afb2c7b84ea10a5	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:ef606bc910f8b04fb24695add1aab242	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:f1f3c0cdfd417e293a2d0b2b818a4f75	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:f29b9699ae3913fee600b6f45737c8ca	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:f2f8cf3198cc7adad0bbcaddd010b138	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:f38567e3cd9014eb6a0946ddd9880193	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:f77c19da18c2b97cab8bb80043db5660	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:f7cd20233492435ad1dd06fa49d1b542	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:f88f410677b40d96a9622faa6ed5df94	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:fbf3d6bbe26786092364eb9360bad82f	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:fc73e851e65dbf9afab8fec8a844a801	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:fed56b204b032545a4c2343c45c72ade	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+5'-tRF-Gly-GCC	ENT:fedf74cf6489b9b754d2525a742dfc6b	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
+MI0000060	ENT:901fd71c8004395945bb76810f14cd16	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MI0000061	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MI0000062	ENT:417a26476391105090834971886bccc0	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MI0000064	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MI0000077	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MI0006353	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MI0006410	ENT:c6910069653dd668f93cef53fe895d69	fuzzy F3	pilot_v1 / miRBase v22 miRNA.dead	database_stated	yes	
+MI0015894	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MIMAT0000062	ENT:db572b223186b5235717611349648129	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MIMAT0000064	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MIMAT0000076	ENT:d756582054416f2ee642c29499f47263	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MIMAT0004494	ENT:b28e649898792e91e7fced22caec8052	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MIMAT0005881	ENT:4807633457dd564579a0d5766e8376ce	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MIMAT0005927	ENT:c6910069653dd668f93cef53fe895d69	fuzzy F3	pilot_v1 / selected_ids.tsv	database_stated	yes	
+MIMAT0016916	ENT:50ff8186605351ff267b58b9335dabd3	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+MT-TS1	LOC:GRCh38:chrM:7445-7514:-	exact	pilot_v1 / Ensembl REST GRCh38 MT-TS1	database_stated	yes	
+RNU1-1	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nuclear
+RNU1-1	LOC:GRCh38:chr1:16514121-16514285:-	exact	v49 / GENCODE / ENSG00000206652.1	database_stated	yes	RNA, small nuclear
+RNU2-1	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nuclear
+RNU2-1	LOC:GRCh38:chr17:43233789-43233977:-	exact	v49 / GENCODE / ENSG00000274585.2	database_stated	yes	RNA, small nuclear
+RNU4ATAC	ENT:3508eccc0ac006a5f21139271f0543b4	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nuclear
+RNU4ATAC	LOC:GRCh38:chr2:121530879-121531009:+	exact	v49 / GENCODE / ENSG00000264229.2	database_stated	yes	RNA, small nuclear
+RNU6-1	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nuclear
+RNU6-1	ENT:e2895f7a854c20733902bf1987e69062	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nuclear
+RNU6-1	LOC:GRCh38:chr15:67839938-67840045:-	exact	v49 / GENCODE / ENSG00000206625.1	database_stated	yes	RNA, small nuclear
+SNORA73A	ENT:540cc15ecc755d892f2bad3d10388338	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
+SNORA73A	ENT:b7fa4891b427e54f7ea479b98693a49c	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
+SNORA73A	LOC:GRCh38:chr1:28507365-28507571:+	exact	v49 / GENCODE / ENSG00000274266.1	database_stated	yes	RNA, small nucleolar
+SNORD118	ENT:51ad7bb461cc804202c84884418bb4d9	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
+SNORD118	ENT:e0b4e0c330b1deb34b6ac9a7b314d393	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
+SNORD118	ENT:e8c0486009ac77e699b5c347b75c8d80	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
+SNORD118	LOC:GRCh38:chr17:8173451-8173588:-	exact	v49 / GENCODE / ENSG00000200463.2	database_stated	yes	RNA, small nucleolar
+SNORD3A	ENT:157bc2a6fd815ea6e63a873bd648662e	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
+SNORD3A	ENT:f98e395e816372f4b5a814213381d2fa	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
+SNORD3A	LOC:GRCh38:chr17:19188015-19188714:+	exact	v49 / GENCODE / ENSG00000263934.5	database_stated	yes	RNA, small nucleolar
+URS0000002D9E	ENT:0382bc04ef738fec1731b83f83877e86	exact	r28 / RNAcentral	database_stated	yes	
+URS0000002D9E_9606	ENT:0382bc04ef738fec1731b83f83877e86	exact	r28 / RNAcentral	database_stated	yes	
+URS0000031E12_9606	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS000009262D	ENT:b28e649898792e91e7fced22caec8052	exact	r28 / RNAcentral	database_stated	yes	
+URS000009262D_9606	ENT:b28e649898792e91e7fced22caec8052	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS000009262D_9606	ENT:b28e649898792e91e7fced22caec8052	exact	r28 / RNAcentral	database_stated	yes	
+URS000009AC8B_9606	ENT:cccc9a70ba5c1e161a8973a60371d855	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS00000AF93C	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral	database_stated	yes	
+URS00000AF93C_9606	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS00000AF93C_9606	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral	database_stated	yes	
+URS00000DE3E2	ENT:b7fa4891b427e54f7ea479b98693a49c	exact	r28 / RNAcentral	database_stated	yes	
+URS00000DE3E2_9606	ENT:b7fa4891b427e54f7ea479b98693a49c	exact	r28 / RNAcentral	database_stated	yes	
+URS000013B42D_9606	ENT:35de9bd9f215cfed529286e2b3697394	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS000014BA55	ENT:bab0a18d251232411daa9bbfbd7f7640	exact	r28 / RNAcentral	database_stated	yes	
+URS000014BA55_9606	ENT:bab0a18d251232411daa9bbfbd7f7640	exact	r28 / RNAcentral	database_stated	yes	
+URS000015DAC3	ENT:41ca4ab57e3a53fa64cbbae26a030dae	exact	r28 / RNAcentral	database_stated	yes	
+URS000015DAC3_9606	ENT:41ca4ab57e3a53fa64cbbae26a030dae	exact	r28 / RNAcentral	database_stated	yes	
+URS00001618FC_9606	ENT:426c454e7a73e4eabaed30b3ff40ceaa	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS0000161979_9606	ENT:c17c36c618b44e3b9f092b0981012fe9	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS00001EC8D7	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r28 / RNAcentral	database_stated	yes	
+URS00001EC8D7_9606	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r28 / RNAcentral	database_stated	yes	
+URS0000222FD2_9606	ENT:9babd369a04344a41fddc0750bbdd300	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS000025B782	ENT:8d1ab517c33e8d68d4e03149eb143f92	exact	r28 / RNAcentral	database_stated	yes	
+URS000025B782_9606	ENT:8d1ab517c33e8d68d4e03149eb143f92	exact	pilot_v1 / selected_ids.tsv RNAcentral parent ID	database_stated	yes	
+URS000025B782_9606	ENT:8d1ab517c33e8d68d4e03149eb143f92	exact	r28 / RNAcentral	database_stated	yes	
+URS000032B6B6	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r28 / RNAcentral	database_stated	yes	
+URS000032B6B6_9606	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r28 / RNAcentral	database_stated	yes	
+URS0000353492	ENT:50ff8186605351ff267b58b9335dabd3	exact	r28 / RNAcentral	database_stated	yes	
+URS0000353492_9606	ENT:50ff8186605351ff267b58b9335dabd3	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS0000353492_9606	ENT:50ff8186605351ff267b58b9335dabd3	exact	r28 / RNAcentral	database_stated	yes	
+URS000035C796	ENT:e2895f7a854c20733902bf1987e69062	exact	r28 / RNAcentral	database_stated	yes	
+URS000035C796_9606	ENT:e2895f7a854c20733902bf1987e69062	exact	r28 / RNAcentral	database_stated	yes	
+URS000038F4B2_9606	ENT:d4ccefe6933f7cfa438525f011c5893d	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS000039ED8D	ENT:d756582054416f2ee642c29499f47263	exact	r28 / RNAcentral	database_stated	yes	
+URS000039ED8D_9606	ENT:d756582054416f2ee642c29499f47263	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS000039ED8D_9606	ENT:d756582054416f2ee642c29499f47263	exact	r28 / RNAcentral	database_stated	yes	
+URS00003A672F	ENT:d895f16c4ce009e8e2fdd81ddf64ee9f	exact	r28 / RNAcentral	database_stated	yes	
+URS00003A672F_9606	ENT:d895f16c4ce009e8e2fdd81ddf64ee9f	exact	r28 / RNAcentral	database_stated	yes	
+URS00003C9A26_9606	ENT:1ad53db5d790819d20741b020e34c05d	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS00003EE995	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	exact	r28 / RNAcentral	database_stated	yes	
+URS00003EE995_9606	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	exact	r28 / RNAcentral	database_stated	yes	
+URS00003F0B88_9606	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS0000416056	ENT:db572b223186b5235717611349648129	exact	r28 / RNAcentral	database_stated	yes	
+URS0000416056_9606	ENT:db572b223186b5235717611349648129	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS0000416056_9606	ENT:db572b223186b5235717611349648129	exact	r28 / RNAcentral	database_stated	yes	
+URS00004359E4	ENT:b1f4da14dcee1f3bf58d346f4d3f5765	exact	r28 / RNAcentral	database_stated	yes	
+URS00004359E4_9606	ENT:b1f4da14dcee1f3bf58d346f4d3f5765	exact	r28 / RNAcentral	database_stated	yes	
+URS00004560AA	ENT:5ce1303379578a18572c53972ff3a7df	exact	r28 / RNAcentral	database_stated	yes	
+URS00004560AA_9606	ENT:5ce1303379578a18572c53972ff3a7df	exact	r28 / RNAcentral	database_stated	yes	
+URS000047E28E	ENT:4807633457dd564579a0d5766e8376ce	exact	r28 / RNAcentral	database_stated	yes	
+URS000047E28E_9606	ENT:4807633457dd564579a0d5766e8376ce	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS000047E28E_9606	ENT:4807633457dd564579a0d5766e8376ce	exact	r28 / RNAcentral	database_stated	yes	
+URS00004A4D73	ENT:540cc15ecc755d892f2bad3d10388338	exact	r28 / RNAcentral	database_stated	yes	
+URS00004A4D73_9606	ENT:540cc15ecc755d892f2bad3d10388338	exact	r28 / RNAcentral	database_stated	yes	
+URS00004BC34C_9606	ENT:417a26476391105090834971886bccc0	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS00004BF687_9606	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS000050DE77	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	r28 / RNAcentral	database_stated	yes	
+URS000050DE77_9606	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS000050DE77_9606	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	r28 / RNAcentral	database_stated	yes	
+URS000051E212	ENT:e7b2e1c78d7a08c1d883ad111b0f049c	exact	r28 / RNAcentral	database_stated	yes	
+URS000051E212_9606	ENT:e7b2e1c78d7a08c1d883ad111b0f049c	exact	r28 / RNAcentral	database_stated	yes	
+URS000053962A	ENT:f98e395e816372f4b5a814213381d2fa	exact	r28 / RNAcentral	database_stated	yes	
+URS000053962A_9606	ENT:f98e395e816372f4b5a814213381d2fa	exact	r28 / RNAcentral	database_stated	yes	
+URS0000552BBC	ENT:9bd3e84e09634403b9eec9f130fd0d03	exact	r28 / RNAcentral	database_stated	yes	
+URS0000552BBC_9606	ENT:9bd3e84e09634403b9eec9f130fd0d03	exact	r28 / RNAcentral	database_stated	yes	
+URS000058975E	ENT:7040fbcbf2733515a7c2b96496a4b4a4	exact	r28 / RNAcentral	database_stated	yes	
+URS000058975E_9606	ENT:7040fbcbf2733515a7c2b96496a4b4a4	exact	r28 / RNAcentral	database_stated	yes	
+URS00005A4CE1	ENT:157bc2a6fd815ea6e63a873bd648662e	exact	r28 / RNAcentral	database_stated	yes	
+URS00005A4CE1_9606	ENT:157bc2a6fd815ea6e63a873bd648662e	exact	r28 / RNAcentral	database_stated	yes	
+URS00005B9FD8	ENT:0d6beafbf03914a7ad10b0a0a1f7b1a1	exact	r28 / RNAcentral	database_stated	yes	
+URS00005B9FD8_9606	ENT:0d6beafbf03914a7ad10b0a0a1f7b1a1	exact	r28 / RNAcentral	database_stated	yes	
+URS00005D84C5	ENT:94ebd3b4865fc426944865ba76d3bc52	exact	r28 / RNAcentral	database_stated	yes	
+URS00005D84C5	ENT:94ebd3b4865fc426944865ba76d3bc52	exact	r28 / RNAcentral r28	database_stated	yes	
+URS00005D84C5_9606	ENT:94ebd3b4865fc426944865ba76d3bc52	exact	r28 / RNAcentral	database_stated	yes	
+URS00005EB5B7_9606	ENT:901fd71c8004395945bb76810f14cd16	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS0000626424	ENT:3a7db4198b7bccacf3a79c9f97e09209	exact	r28 / RNAcentral	database_stated	yes	
+URS0000626424	ENT:3a7db4198b7bccacf3a79c9f97e09209	exact	r28 / RNAcentral r28	database_stated	yes	
+URS0000626424_9606	ENT:3a7db4198b7bccacf3a79c9f97e09209	exact	r28 / RNAcentral	database_stated	yes	
+URS000062BB2C	ENT:f9fa9faa948306b3d09014ef5b034e37	exact	r28 / RNAcentral	database_stated	yes	
+URS000062BB2C	ENT:f9fa9faa948306b3d09014ef5b034e37	exact	r28 / RNAcentral r28	database_stated	yes	
+URS000062BB2C_9606	ENT:f9fa9faa948306b3d09014ef5b034e37	exact	r28 / RNAcentral	database_stated	yes	
+URS0000639DBE_9606	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS000063E4FD_9606	ENT:e4498bf247c540da2e30c9bdd8e0bc5f	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS000063FB43	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral	database_stated	yes	
+URS000063FB43_9606	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS000063FB43_9606	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral	database_stated	yes	
+URS000064E10F_9606	ENT:700b5b0f1a068d92e621d12af8076a78	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS000065DF9C	ENT:2336895cc7c850607376af972ac85408	exact	r28 / RNAcentral	database_stated	yes	
+URS000065DF9C_9606	ENT:2336895cc7c850607376af972ac85408	exact	r28 / RNAcentral	database_stated	yes	
+URS000069D3EA	ENT:51ad7bb461cc804202c84884418bb4d9	exact	r28 / RNAcentral	database_stated	yes	
+URS000069D3EA_9606	ENT:51ad7bb461cc804202c84884418bb4d9	exact	r28 / RNAcentral	database_stated	yes	
+URS00006A384C	ENT:acfbe17d44f13822b0dfedcb48e588bc	exact	r28 / RNAcentral	database_stated	yes	
+URS00006A384C_9606	ENT:acfbe17d44f13822b0dfedcb48e588bc	exact	r28 / RNAcentral	database_stated	yes	
+URS00006A3E7F	ENT:ad51a06a56c4444bb76240427faddd97	exact	r28 / RNAcentral	database_stated	yes	
+URS00006A3E7F_9606	ENT:ad51a06a56c4444bb76240427faddd97	exact	r28 / RNAcentral	database_stated	yes	
+URS00006ABCCE_9606	ENT:30449037d673bc210d942d31a124c260	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS00006B0107	ENT:f1751e6b107aa5c944da23641a150354	exact	r28 / RNAcentral	database_stated	yes	
+URS00006B0107	ENT:f1751e6b107aa5c944da23641a150354	exact	r28 / RNAcentral r28	database_stated	yes	
+URS00006B0107_9606	ENT:f1751e6b107aa5c944da23641a150354	exact	r28 / RNAcentral	database_stated	yes	
+URS00006CC2CC_9606	ENT:82916a094fb5799c8aeeea6ba46d7709	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS00006D186A	ENT:35c6f164d802a39726e1b4542df51d42	exact	r28 / RNAcentral	database_stated	yes	
+URS00006D186A_9606	ENT:35c6f164d802a39726e1b4542df51d42	exact	r28 / RNAcentral	database_stated	yes	
+URS0000702883_9606	ENT:7f281fb4f2a773c019354c9c54714957	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS000072A930_9606	ENT:cda9fd2611ce43f1639b02ad8b83c089	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
+URS000075ADBA	ENT:3508eccc0ac006a5f21139271f0543b4	exact	r28 / RNAcentral	database_stated	yes	
+URS000075ADBA_9606	ENT:3508eccc0ac006a5f21139271f0543b4	exact	r28 / RNAcentral	database_stated	yes	
+URS000075D26F_9606	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS000075D637	ENT:e0b4e0c330b1deb34b6ac9a7b314d393	exact	r28 / RNAcentral	database_stated	yes	
+URS000075D637_9606	ENT:e0b4e0c330b1deb34b6ac9a7b314d393	exact	r28 / RNAcentral	database_stated	yes	
+URS000075E8CE_9606	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
+URS00021EDA78	ENT:e8c0486009ac77e699b5c347b75c8d80	exact	r28 / RNAcentral	database_stated	yes	
+URS00021EDA78_9606	ENT:e8c0486009ac77e699b5c347b75c8d80	exact	r28 / RNAcentral	database_stated	yes	
+chr1.trna145	LOC:GRCh38:chr1:16545938-16546009:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr1.trna4	LOC:GRCh38:chr1:16861920-16861991:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr1.trna47	LOC:GRCh38:chr1:161443303-161443374:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr1.trna49	LOC:GRCh38:chr1:161450676-161450747:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr1.trna51	LOC:GRCh38:chr1:161458107-161458178:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr1.trna53	LOC:GRCh38:chr1:161465467-161465538:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr1.trna79	LOC:GRCh38:chr1:161523846-161523917:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr11.trna10	LOC:GRCh38:chr11:122559946-122560019:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr12.trna6	LOC:GRCh38:chr12:98504251-98504323:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr13.trna3	LOC:GRCh38:chr13:44917926-44917998:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr13.trna5	LOC:GRCh38:chr13:41060737-41060809:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr15.trna11	LOC:GRCh38:chr15:26082233-26082305:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr16.trna19	LOC:GRCh38:chr16:70788693-70788764:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr16.trna20	LOC:GRCh38:chr16:70789506-70789577:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr16.trna25	LOC:GRCh38:chr16:70779038-70779109:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr16.trna26	LOC:GRCh38:chr16:70778210-70778281:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr17.trna37	LOC:GRCh38:chr17:8220868-8220940:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr17.trna4	LOC:GRCh38:chr17:8125745-8125816:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr17.trna5	LOC:GRCh38:chr17:8186357-8186429:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr2.trna17	LOC:GRCh38:chr2:156401146-156401217:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr2.trna19	LOC:GRCh38:chr2:130337127-130337199:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr21.trna1	LOC:GRCh38:chr21:17454788-17454859:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr5.trna15	LOC:GRCh38:chr5:181188415-181188488:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr6.trna116	LOC:GRCh38:chr6:28795963-28796035:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr6.trna136	LOC:GRCh38:chr6:27902907-27902978:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr6.trna151	LOC:GRCh38:chr6:27591813-27591886:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr6.trna181	LOC:GRCh38:chr6:26331443-26331515:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr6.trna183	LOC:GRCh38:chr6:26319101-26319173:-	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr6.trna73	LOC:GRCh38:chr6:28747743-28747816:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+chr6.trna87	LOC:GRCh38:chr6:144216546-144216629:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
+hsa-let-7a-1	ENT:901fd71c8004395945bb76810f14cd16	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-let-7a-2	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-let-7a-3	ENT:417a26476391105090834971886bccc0	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-let-7a-5p	ENT:db572b223186b5235717611349648129	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-let-7a-5p	ENT:db572b223186b5235717611349648129	exact	r28 / RNAcentral r28	database_stated	yes	
+hsa-let-7c	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-let-7c-5p	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-let-7c-5p	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	r28 / RNAcentral r28	database_stated	yes	
+hsa-miR-1274a	ENT:c6910069653dd668f93cef53fe895d69	fuzzy F3; F4	pilot_v1 / selected_ids.tsv sequence evidence	calculated_by_exact_sequence_match	yes	
+hsa-miR-1291	ENT:4807633457dd564579a0d5766e8376ce	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-miR-1291	ENT:4807633457dd564579a0d5766e8376ce	exact	r28 / RNAcentral r28	database_stated	yes	
+hsa-miR-21-3p	ENT:b28e649898792e91e7fced22caec8052	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-miR-21-3p	ENT:b28e649898792e91e7fced22caec8052	exact	r28 / RNAcentral r28	database_stated	yes	
+hsa-miR-21-5p	ENT:d756582054416f2ee642c29499f47263	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-miR-21-5p	ENT:d756582054416f2ee642c29499f47263	exact	r28 / RNAcentral r28	database_stated	yes	
+hsa-miR-4286	ENT:50ff8186605351ff267b58b9335dabd3	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-miR-4286	ENT:50ff8186605351ff267b58b9335dabd3	fuzzy F4	pilot_v1 / selected_ids.tsv sequence evidence	calculated_by_exact_sequence_match	yes	
+hsa-miR-4286	ENT:50ff8186605351ff267b58b9335dabd3	exact	r28 / RNAcentral r28	database_stated	yes	
+hsa-mir-1291	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-mir-21	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+hsa-mir-21	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral r28	database_stated	yes	
+hsa-mir-4286	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
+piR-35545	ENT:7040fbcbf2733515a7c2b96496a4b4a4	exact	r28 / RNAcentral r28	database_stated	yes	
+piR-35953	ENT:b1f4da14dcee1f3bf58d346f4d3f5765	exact	r28 / RNAcentral r28	database_stated	yes	
+piR-36743	ENT:0382bc04ef738fec1731b83f83877e86	exact	pilot_v1 / selected_ids.tsv	unverified	yes	
+piR-651	ENT:5ce1303379578a18572c53972ff3a7df	fuzzy F6	r28 / RNAcentral r28	database_stated	yes	
+piR-651	ENT:bab0a18d251232411daa9bbfbd7f7640	fuzzy F6	r28 / RNAcentral r28	database_stated	yes	
+piR-651	ENT:e7b2e1c78d7a08c1d883ad111b0f049c	fuzzy F6	r28 / RNAcentral r28	database_stated	yes	
+piR-823	ENT:0d6beafbf03914a7ad10b0a0a1f7b1a1	fuzzy F6	r28 / RNAcentral r28	database_stated	yes	
+piR-823	ENT:41ca4ab57e3a53fa64cbbae26a030dae	fuzzy F6	r28 / RNAcentral r28	database_stated	yes	
+piR-823	ENT:d895f16c4ce009e8e2fdd81ddf64ee9f	fuzzy F6	r28 / RNAcentral r28	database_stated	yes	
+piR-hsa-28877	ENT:0382bc04ef738fec1731b83f83877e86	exact	pilot_v1 / RNAcentral r28 piRBase mapping URS0000002D9E_9606 -> piR-hsa-28877 -> piRNA	database_stated	yes	
+tDR-59:76-Ala-AGC-1	ENT:584cc8c8ab04cff8036f4740865611b4	exact	pilot_v1 / selected_ids.tsv	unverified	yes	
+tRF-16-P4R8YPE	ENT:f2f8cf3198cc7adad0bbcaddd010b138	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-16-PNR8YPE	ENT:e5c9e5890b5563ddd98fe3ddd3491ef5	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-17-0RER9LJ	ENT:50ff8186605351ff267b58b9335dabd3	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-17-BBSQ6KJ	ENT:1ee4232c5cd0f35df903e4258731b3bb	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-17-MLQHWU3	ENT:32f89341a5432434e6ed4fc44b68f48c	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-17-P4R8YPP	ENT:0d5f6824a3f53006f4bf8bd883f85cf9	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-17-PNR8YPP	ENT:94c2225cfb2eba4eacca94deca1071fc	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-18-8R1546D2	ENT:584cc8c8ab04cff8036f4740865611b4	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-18-P4R8YP04	ENT:e818c76769781f2bbca2063adc178251	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-18-PNR8YP04	ENT:bd8485e28528366111ab82b2c40f1d64	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-18-SR991HD2	ENT:c6910069653dd668f93cef53fe895d69	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-19-P4R8YPJZ	ENT:25ffcf393bc8d16893d2b5d4f5eccaa3	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-19-PNR8YPJZ	ENT:ac27d78eb7a2e1be841ce921287779b3	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-20-9MVH7P59	ENT:64ccbc765aac938ee93f02bb7cd7e910	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-20-FQ947673	ENT:9737896740e57cf6a6c60b72551d3ae2	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-20-P4R8YP9L	ENT:4c4dcf47d8623b134b2a2035d77aad1c	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-20-PNR8YP9L	ENT:a898c37f18d2066dfbcec4dccd23e4a0	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-21-P4R8YP9L0	ENT:f1f3c0cdfd417e293a2d0b2b818a4f75	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-21-PNR8YP9L0	ENT:5ee533d5058652546f102031fb71101e	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-22-P4R8YP9LL	ENT:88871d14a7e43c7aa17f1d56d9aa2b1d	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-22-P4RUYP9LL	ENT:a3898bf5b742d79227db2034eed58c41	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-22-PLR8YP9LL	ENT:b22e8823e8deb7bc27e6bf7447ec2e27	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-22-PNR8YP9LL	ENT:acae1cc8276c7868682e26a1610093af	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-23-FQ947673X	ENT:7c2105e83a7b869e32b3f1bdac9c3594	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-23-FQR47673X	ENT:83aa1c13a8496505bded21ade222db3b	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-23-LQR47673X	ENT:0a92e2848a959b150e95d82fffe85153	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-23-P4R8YP9LD6	ENT:233c1e2b9e49a1be95f949a7c448df20	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-23-P4RUYP9LD6	ENT:f38567e3cd9014eb6a0946ddd9880193	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-23-PLR8YP9LD6	ENT:5897c751b07fae351945f66bd4192c92	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-23-PNR8YP9LD6	ENT:42785e8aa5e658f2730890f330aa3b31	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-23-XQR47673X	ENT:7636761144377649432145f30888f246	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-24-P4R8YP9LH7	ENT:3008cbecdc9cdf785177da6a092ce9d4	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-24-P4RUYP9LH7	ENT:1bb83cd5778159de14da64d6c0efb50b	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-24-PLR8YP9LH7	ENT:b0e9cba0e4f9bb19394b431d70e790cf	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-24-PNR8YP9LH7	ENT:33770c8e8b2f4abdeff18f45e98fd960	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-25-P4R8YP9LON	ENT:ae86e33dbcc313747cc879051a27b306	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-25-P4RUYP9LON	ENT:059103fd085d157166799b8ca406dd3d	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-25-PLR8YP9LON	ENT:4eab3c44b55b70b9b2e0039c959827b0	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-25-PNR8YP9LON	ENT:62c91e9c9718e1213082644d4ac65dee	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-26-6Q947673FEE	ENT:10680681d50aa70ef538d47eb6fc3ca7	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-26-6QR47673FEE	ENT:db4fb95ebbbfcefd2c198ef8581ffdb2	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-26-FQ947673FEE	ENT:bdb05b654d19a57b138a33a0406cbcda	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-26-LQ947673FEE	ENT:b4c82b6603138e30beb6337d5044b4a0	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-26-LQR47673FEE	ENT:743f700a6e86e0636db2ef1ca8cc64cc	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-26-P4R8YP9LOND	ENT:798efbfab4a9ea2b6006937600fba87b	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-26-PLR8YP9LOND	ENT:8bc0051f9b3af5f067a59faa1b0c2d42	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-26-PNR8YP9LOND	ENT:a5df6f774c4d723295cc5e33a876895c	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-26-XQR47673FEE	ENT:b8833d6e400d0078e5f44fa5e285bd5f	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-27-P4R8YP9LON3	ENT:e00e25d9ffc02bb2779c580830c1d2a1	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-27-PLR8YP9LON3	ENT:ef606bc910f8b04fb24695add1aab242	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-27-PNR8YP9LON3	ENT:85ed0d118e41f7e44a322745bd0e2994	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-28-FQ947673FE03	ENT:8a1186115c730b7d4bbed083dde8b49e	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-28-FQR47673FE03	ENT:ecdf58867aa185a64afb2c7b84ea10a5	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-28-LQ947673FE03	ENT:72f9984fb0146ea25c06044d9c65c5be	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-28-LQR47673FE03	ENT:a89447f528e33960d4fb6d1c6791b3fe	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-28-P4R8YP9LOND5	ENT:71d15ae066bda61e747f3331c6a56106	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-28-PLR8YP9LONDQ	ENT:e3370b55d889b7329cda4122f02ed10b	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-28-PNR8YP9LOND5	ENT:84c6d46de3694ed7e3147f3c328f9593	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-29-6Q947673FEJ5	ENT:c38121f539953b823cf429a1fd164a77	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-29-FQ947673FEJ5	ENT:7f02fa35135ec18c576f44519b93f943	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-29-LQ947673FEJ5	ENT:bc1f8e1936e951a8b74f72d04cecbb13	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-29-LQR47673FEJ5	ENT:dd2e7cd472757344ef80778446925906	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-29-P4R8YP9LONHK	ENT:f88f410677b40d96a9622faa6ed5df94	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-29-PNR8YP9LONHK	ENT:55fa8897e819c3924b0cb1b8e461dd3e	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-30-6Q947673FEWS	ENT:db7971702dc820177fbe02890f95d625	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-30-FQ947673FEWS	ENT:3ac430569476cdb15683cdf5679fa999	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-30-FQR47673FEWS	ENT:55e57ea323538e87ec66d5e71731de38	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-30-LQ947673FEWS	ENT:3ae85e079e499dbc66f61d85d0c04489	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-30-LQR47673FEWS	ENT:ad55c71e85f5267b14af923dfe27e3ef	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-30-P4R8YP9LON4V	ENT:cc97a7d780b37438e1e68232664cf453	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-30-PNR8YP9LON4V	ENT:63472c72af8723e06f057471e3c1d9ad	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-30-XQ947673FEWS	ENT:9857f98a35c4960bea0fc4990f761df9	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-30-XQR47673FEWS	ENT:abe427b4b075c21154c51ca3a553f527	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-3019a	ENT:584cc8c8ab04cff8036f4740865611b4	fuzzy F4	pilot_v1 / PMC13277126 / sequence TCCCCAGTACCTCCACCA	calculated_by_exact_sequence_match	yes	
+tRF-31-6Q947673FEWSD	ENT:20456ca4d86cdad08118c7bf9f9ed33a	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-31-6QR47673FEWSD	ENT:5a97870627a77857486815701f4c07e0	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-31-FQ947673FEWSD	ENT:1c94653ed937a82d79c14a2116fc602e	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-31-LQ947673FEWSD	ENT:2211db1436920c240628df0974f67307	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-31-LQR47673FEWSD	ENT:0336fd9ae132dbe56a60348a2705212f	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-31-P4R8YP9LON4VD	ENT:76ccce63e391ec32aa3d9901eb7c0ffa	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-31-PNR8YP9LON4VD	ENT:b276bb38f32e8fabfe3b1ce8ddfe8d27	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-31-XQR47673FEWSD	ENT:544636aafddebda214d094f88bb758fd	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-6Q947673FEWSJ	ENT:ebf6472c9456cdcb9f69ada1a1fb690f	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-6QR47673FEWSJ	ENT:f77c19da18c2b97cab8bb80043db5660	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-79MP9P9MH57SJ	ENT:0382bc04ef738fec1731b83f83877e86	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-79MP9P9MH57SJ	ENT:0382bc04ef738fec1731b83f83877e86	exact	r28 / RNAcentral r28	database_stated	yes	
+tRF-32-FQ947673FEWSJ	ENT:d7f9122a44a49ae73a5f2fdf1093b7d6	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-FQR47673FEWSJ	ENT:e54a87b486b20f5f5d9fc1697aa2fce4	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-LQ947673FEWSJ	ENT:60d074ac0da417aa515d764a3f3ee7ab	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-LQR47673FEWSJ	ENT:cd9ed02cca01925db362d6d69220c4fb	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-P4R8YP9LON4V3	ENT:d1e416a18af99cf924fa83f348e4e69a	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-PNR8YP9LON4V3	ENT:c69746a8dad8cae6bcb636afa5cd1e08	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-XQ947673FEWSJ	ENT:fedf74cf6489b9b754d2525a742dfc6b	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-32-XQR47673FEWSJ	ENT:b7d7857000e429a5c448bd9741e7e4c2	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-33-6Q947673FEWSD3	ENT:06968e613c43a08b589f7161cf2fe196	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-33-FQ947673FEWSD3	ENT:2095c41fefc626ef978af920a2416f41	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-33-LQ947673FEWSD3	ENT:fbf3d6bbe26786092364eb9360bad82f	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-33-LQR47673FEWSD3	ENT:c87001ee8d739e72036b0a11e9878a4b	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-33-P4R8YP9LON4VDP	ENT:d4e1d2c85902750f765a986bc19b6685	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-33-PNR8YP9LON4VDP	ENT:5219404460c591ecfdfe52fa992e2de8	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-34-LQ947673FEWS1P	ENT:25d6ebc7b61a1a049d3598816c4b7df0	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-34-LQR47673FEWS1P	ENT:020a65723cd8ffc66325a0510cd792b5	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-34-P4R8YP9LON4VHM	ENT:98a356477c0394341544172f29eead18	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-34-PNR8YP9LON4VHM	ENT:c5a4b4d6c9a6c3df0c068eb7917cb54e	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-34-XQ947673FEWS1P	ENT:f7cd20233492435ad1dd06fa49d1b542	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-35-LQ947673FEWS3V	ENT:c95678027b13de7f910b21fe7c562716	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-35-P4R8YP9LON4VN1	ENT:6f6aa3801d15b8a1f715ae24196499e4	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-35-PNR8YP9LON4VN1	ENT:a0ba4aa40d7a1365957119261360e487	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-36-LQ947673FEWS3VD	ENT:26c7f8f402bbe26157faa6f68d96aef2	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-36-P4R8YP9LON4VN1B	ENT:419f8230e2373d6acf1be50a49f5a136	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-36-PNR8YP9LON4VN1B	ENT:a0f9dde6db60c6d5b12eef1aef7c8b4b	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-37-PNR8YP9LON4VN11	ENT:8ca6ab3130ab562f44e0f822869b03de	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-38-P4R8YP9LON4VN18	ENT:84d443a7f98b13f736b866eb957aa98d	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-38-PNR8YP9LON4VN18	ENT:fed56b204b032545a4c2343c45c72ade	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-39-PNR8YP9LON4VN1EM	ENT:2f5ff59623974af9170bcab151aaa665	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-40-P4R8YP9LON4VN1EH	ENT:95af668fb84f08d029b4d71b9b1d48a9	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-40-PNR8YP9LON4VN1EH	ENT:fc73e851e65dbf9afab8fec8a844a801	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-41-PNR8YP9LON4VN1EH0	ENT:d99c1bc377364b49cd130a06706e5b9c	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-42-PNR8YP9LON4VN1EH4	ENT:cf2ce07e7c61b8e0cb7f01a3be874c5f	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-43-P4R8YP9LON4VN1EHDX	ENT:28e610fd43241e360af265686ce10c74	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-43-PNR8YP9LON4VN1EHDX	ENT:f29b9699ae3913fee600b6f45737c8ca	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-44-PNR8YP9LON4VN1EHIS	ENT:0cb201eb31a568ed186e20ed861c93b2	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-45-P4R8YP9LON4VN1EH6K	ENT:d74b8c92b8624285136edbe7b4e2a840	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-45-PNR8YP9LON4VN1EH6K	ENT:e02cfd814ab0d6276bc8cb2421089d91	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-46-PNR8YP9LON4VN1EH6KD	ENT:c882e90558fe3d631c5931bf08c1a200	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-47-PNR8YP9LON4VN1EH6KJ	ENT:1b1c76641163f35fca4957b46149f852	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-48-PNR8YP9LON4VN1EH6KDJ	ENT:bb50f65f6f0f10cd193f4d79b768264e	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-49-PNR8YP9LON4VN1EH6K1K	ENT:df99edfb4a60a14f5db07babaa8dd664	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRF-50-PNR8YP9LON4VN1EH6KK8	ENT:535cd19bff9083c3be4484611565c5c8	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
+tRNA-Ala-AGC-1-1	LOC:GRCh38:chr6:28795963-28796035:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Glu-TTC-1-1	LOC:GRCh38:chr2:130337127-130337199:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Glu-TTC-1-2	LOC:GRCh38:chr13:41060737-41060809:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Glu-TTC-2-1	LOC:GRCh38:chr13:44917926-44917998:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Glu-TTC-2-2	LOC:GRCh38:chr15:26082233-26082305:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-CCC-1-1	LOC:GRCh38:chr1:16545938-16546009:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-CCC-1-2	LOC:GRCh38:chr1:16861920-16861991:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-1-1	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral r28	database_stated	yes	
+tRNA-Gly-GCC-1-1	LOC:GRCh38:chr1:161443303-161443374:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-1-2	LOC:GRCh38:chr1:161450676-161450747:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-1-3	LOC:GRCh38:chr1:161458107-161458178:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-1-4	LOC:GRCh38:chr1:161465467-161465538:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-1-5	LOC:GRCh38:chr21:17454788-17454859:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-2-1	LOC:GRCh38:chr1:161523846-161523917:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-2-2	LOC:GRCh38:chr2:156401146-156401217:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-2-3	LOC:GRCh38:chr6:27902907-27902978:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-2-4	LOC:GRCh38:chr16:70779038-70779109:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-2-5	LOC:GRCh38:chr16:70789506-70789577:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-2-6	LOC:GRCh38:chr17:8125745-8125816:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-3-1	LOC:GRCh38:chr16:70778210-70778281:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Gly-GCC-5-1	LOC:GRCh38:chr16:70788693-70788764:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Leu-TAA-1-1	LOC:GRCh38:chr6:144216546-144216629:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Lys-TTT-2-1	LOC:GRCh38:chr11:122559946-122560019:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Lys-TTT-4-1	LOC:GRCh38:chr6:27591813-27591886:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Lys-TTT-7-1	LOC:GRCh38:chr6:28747743-28747816:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Trp-CCA-1-1	LOC:GRCh38:chr17:8220868-8220940:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Trp-CCA-3-1	LOC:GRCh38:chr6:26319101-26319173:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Trp-CCA-3-2	LOC:GRCh38:chr6:26331443-26331515:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Trp-CCA-3-3	LOC:GRCh38:chr17:8186357-8186429:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Trp-CCA-4-1	LOC:GRCh38:chr12:98504251-98504323:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+tRNA-Val-AAC-2-1	LOC:GRCh38:chr5:181188415-181188488:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
+trna6_TrpCCA_12	LOC:GRCh38:chr12:98504251-98504323:+	exact	pilot_v1 / MINTmap v1 locus label	calculated_by_exact_sequence_match	yes	
+trnalookalike6_SerTGA_1	LOC:GRCh38:chr1:632616-632685:-	exact	pilot_v1 / MINTmap GRCh37 locus mapped to GRCh38 by Ensembl REST	database_stated	yes	

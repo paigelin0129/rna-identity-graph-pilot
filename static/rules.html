@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linking &amp; Identity Rules · RNA Identity Graph</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/static/styles.css?v=10">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>RNA Identity Graph</h1>
+    </div>
+    <a class="nav-link" href="/">← Back to Graph</a>
+  </header>
+
+  <main>
+    <section class="panel rules-intro">
+      <p class="eyebrow">DETERMINISTIC RULE ENGINE</p>
+      <h2>How Identity &amp; Linking Rules Work</h2>
+    </section>
+
+    <section class="rules-grid">
+      <article class="panel rule-card">
+        <div class="rule-num">01</div>
+        <p class="eyebrow">ENTITY IDENTITY</p>
+        <h3>Exact Sequence Identity (MD5)</h3>
+        <ul>
+          <li><b>Normalization:</b> All sequences are uppercased, converted from <code>U</code> to <code>T</code>, stripped of whitespace, and hashed into a 32-char MD5 fingerprint (<code>ENT:&lt;MD5&gt;</code>).</li>
+          <li><b>Strict boundary:</b> Only 100% identical sequences share the same Entity node. A single-nucleotide difference (e.g., <code>let-7a-5p</code> vs <code>let-7c-5p</code>, <code>T3</code> vs <code>T4</code>), overlapping coordinates, or shared family never merges two entities.</li>
+          <li><b>Schema enforcement:</b> Enforced at the SQLite layer via <code>UNIQUE</code> constraints on both <code>sequence_dna</code> and <code>sequence_md5</code>.</li>
+        </ul>
+      </article>
+
+      <article class="panel rule-card">
+        <div class="rule-num">02</div>
+        <p class="eyebrow">ALIAS MATCHING</p>
+        <h3>Case-Sensitive Exact Match &amp; F1–F6 Allowlist</h3>
+        <ul>
+          <li><b>Exact first:</b> Matching is strictly case-sensitive by default (preserving mature <code>miR-21</code> vs precursor <code>mir-21</code>).</li>
+          <li><b>Allowed relaxations (F1–F6):</b> Only six audited rules are permitted when exact lookup fails — HGNC previous/alias symbols (<code>F1</code>), suffix stripping like <code>-001</code> (<code>F2</code>), deprecated <code>miRNA.dead</code> records (<code>F3</code>), literature sequence lookup (<code>F4</code>), descriptive tRF family names (<code>F5</code>), and cross-system piRNA candidates (<code>F6</code>).</li>
+          <li><b>Two-dimensional tracking &amp; bans:</b> Every alias records both <code>match_type</code> and <code>link_evidence</code> (<code>unverified</code> entries are excluded from resolution). Stripping <code>5p/3p</code>, dropping <code>.1</code> versions, or equating <code>piR-N</code> with <code>piR-hsa-N</code> is strictly forbidden.</li>
+        </ul>
+      </article>
+
+      <article class="panel rule-card">
+        <div class="rule-num">03</div>
+        <p class="eyebrow">BIOLOGICAL LINKING</p>
+        <h3>Cross-Level &amp; Cross-Database Rules</h3>
+        <ul>
+          <li><b>Temporary 3′ CCA for tRF matching:</b> Mature tRNA references in GtRNAdb and MINTmap omit the post-transcriptional 3′ <code>CCA</code> tail. The builder appends <code>CCA</code> temporarily during fragment matching (without mutating the stored parent sequence) and records <code>cca_required</code> plus <code>fragment_start</code>–<code>fragment_end</code>.</li>
+          <li><b>Via-parent locus resolution:</b> Short tRFs do not link directly to genomic coordinates; they resolve via <code>tRF → parent tRNA → GRCh38 locus</code>.</li>
+          <li><b>Assembly separation:</b> GRCh37 coordinates (MINTmap) are never compared directly against GRCh38; they are bridged by sequence matching or Ensembl REST coordinate mapping.</li>
+          <li><b>Unified 0-based BED coordinates:</b> GFF3/GTF starts are shifted by <code>-1</code> and piRBase chromosomes normalized with <code>chr</code> before computing <code>overlaps</code>.</li>
+        </ul>
+      </article>
+
+      <article class="panel rule-card">
+        <div class="rule-num">04</div>
+        <p class="eyebrow">CONFLICT PRESERVATION</p>
+        <h3>Preserve Ambiguity &amp; Cross-Class Conflicts</h3>
+        <ul>
+          <li><b>Never discard candidates:</b> When one name maps to multiple sequences, parents, or genomic loci, all candidates are retained and flagged as <code>ambiguous</code> with the exact candidate count.</li>
+          <li><b>Keep conflicting classes:</b> When different databases assign the same sequence to different RNA classes (e.g., <code>miRNA</code> and <code>tRF</code> in <code>M6</code>, or <code>piRNA</code> and <code>tRF</code> in <code>T6</code>), both classifications are preserved and surfaced in the warning banner rather than merged or overridden.</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="page-footer">
+      <a class="footer-link" href="/">← Back to RNA Identity Graph</a>
+    </footer>
+  </main>
+</body>
+</html>
