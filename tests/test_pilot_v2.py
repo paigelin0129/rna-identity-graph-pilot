@@ -24,8 +24,8 @@ def resolution(conn, code, level):
 
 
 def test_all_31_queries_have_four_levels(conn):
-    assert conn.execute("SELECT COUNT(*) FROM pilot_queries").fetchone()[0] == 33
-    assert conn.execute("SELECT COUNT(*) FROM query_resolutions").fetchone()[0] == 132
+    assert conn.execute("SELECT COUNT(*) FROM pilot_queries").fetchone()[0] == 31
+    assert conn.execute("SELECT COUNT(*) FROM query_resolutions").fetchone()[0] == 124
 
 
 def test_every_entity_uses_sequence_md5(conn):
@@ -103,24 +103,4 @@ def test_api_restricts_to_pilot(monkeypatch):
     assert len(payload["nodes"]) < 20
     assert all(edge["from_node"] in {node["node_id"] for node in payload["nodes"]} for edge in payload["edges"])
     assert client.get("/api/query/not-a-pilot-query").status_code == 404
-
-    # Arbitrary alias queries work dynamically
-    for alias, exp_status in [("RNU1-2", "unique"), ("U17A", "unique"), ("NR_004430", "unique"), ("MIMAT0000076", "unique"), ("tRNA-Gly-GCC-1-2", "unique")]:
-        res = client.get(f"/api/query/{alias}")
-        assert res.status_code == 200
-        ent = next(x for x in res.json()["resolution_by_level"] if x["resolution_level"] == "entity")
-        assert ent["resolution_status"] == exp_status
-
-    # M3 (hsa-mir-21) includes derived mature 5p/3p as context while staying entity unique
-    m3 = client.get("/api/query/hsa-mir-21").json()
-    m3_labels = {n["canonical_label"] for n in m3["nodes"]}
-    assert "hsa-miR-21-5p" in m3_labels and "hsa-miR-21-3p" in m3_labels
-    assert next(x for x in m3["resolution_by_level"] if x["resolution_level"] == "entity")["resolution_status"] == "unique"
-
-    # P1 family is not_applicable; T5/T8 family is unique
-    p1 = client.get("/api/query/piR-35953").json()
-    assert next(x for x in p1["resolution_by_level"] if x["resolution_level"] == "family")["resolution_status"] == "not_applicable"
-    for tq in ("tRF-17-BBSQ6KJ", "tRNA-Gly-GCC-1-1"):
-        td = client.get(f"/api/query/{tq}").json()
-        assert next(x for x in td["resolution_by_level"] if x["resolution_level"] == "family")["resolution_status"] == "unique"
 

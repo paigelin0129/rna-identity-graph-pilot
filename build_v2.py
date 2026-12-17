@@ -13,7 +13,6 @@ import csv
 import gzip
 import hashlib
 import json
-import os
 import re
 import shutil
 import sqlite3
@@ -26,10 +25,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-from resolver import LEVELS, resolve_query
-
 RELEASE_ID = "pilot_v2"
 ASSEMBLY = "GRCh38"
+LEVELS = ("entity", "locus", "family", "class")
 URS_RE = re.compile(r"URS[0-9A-F]{10}(?:_9606)?")
 EXTRA_QUERY_URS = {
     "P3": ["URS00004560AA_9606", "URS000014BA55_9606", "URS000051E212_9606"],
@@ -147,11 +145,9 @@ def parse_bed(path: Path, target_urs):
     return rows
 
 
-def parse_gtf_genes(path: Path, names, ensembl_ids=()):
+def parse_gtf_genes(path: Path, names):
     result = defaultdict(list)
-    by_ensg = defaultdict(list)
-    wanted_names = set(names)
-    wanted_ensg = {e.split(".")[0] for e in ensembl_ids if e}
+    wanted = set(names)
     pattern = re.compile(r'(\w+) "([^"]*)"')
     with gzip.open(path, "rt", encoding="utf-8", errors="replace") as handle:
         for line in handle:
@@ -162,19 +158,14 @@ def parse_gtf_genes(path: Path, names, ensembl_ids=()):
                 continue
             attrs = dict(pattern.findall(fields[8]))
             name = attrs.get("gene_name", "")
-            gid = attrs.get("gene_id", "")
-            gid_base = gid.split(".")[0]
-            rec = {
-                "chromosome": fields[0], "start": int(fields[3]) - 1,
-                "end": int(fields[4]), "strand": fields[6],
-                "gene_id": gid, "gene_name": name,
-                "gene_type": attrs.get("gene_type", ""),
-            }
-            if name in wanted_names:
-                result[name].append(rec)
-            if gid_base in wanted_ensg:
-                by_ensg[gid_base].append(rec)
-    return result, by_ensg
+            if name in wanted:
+                result[name].append({
+                    "chromosome": fields[0], "start": int(fields[3]) - 1,
+                    "end": int(fields[4]), "strand": fields[6],
+                    "gene_id": attrs.get("gene_id", ""),
+                    "gene_type": attrs.get("gene_type", ""),
+                })
+    return result
 
 
 def class_name(text: str):
@@ -438,81 +429,12 @@ def supplement(store: Store, selected_rows, raw_dir: Path, old_raw: Path, refere
                            "Rfam family.txt", "15.1", f"{family}: {family_types.get(family, '')}")
 
     hgnc_locus_types = {}
-    hgnc_by_sym = {}
-    hgnc_by_id = {}
     hgnc_path = reference_raw / "hgnc" / "hgnc_complete_set.txt"
     if hgnc_path.exists():
         with hgnc_path.open("r", encoding="utf-8", errors="replace") as handle:
             for item in csv.DictReader(handle, delimiter="\t"):
-                sym = (item.get("symbol") or "").strip()
-                hid = (item.get("hgnc_id") or "").strip()
-                if not sym:
-                    continue
-                if item.get("locus_type"):
-                    hgnc_locus_types[sym] = item["locus_type"]
-                prevs = [p.strip().strip('"') for p in (item.get("prev_symbol") or "").split("|") if p.strip().strip('"')]
-                aliases_list = [a.strip().strip('"') for a in (item.get("alias_symbol") or "").split("|") if a.strip().strip('"')]
-                rec = {
-                    "symbol": sym,
-                    "hgnc_id": hid,
-                    "ensembl_gene_id": (item.get("ensembl_gene_id") or "").strip(),
-                    "locus_type": item.get("locus_type", ""),
-                    "fuzzy_names": prevs + aliases_list,
-                }
-                hgnc_by_sym[sym] = rec
-                if hid:
-                    hgnc_by_id[hid] = rec
-
-    # Scan all 8 RNAcentral id_mapping.*.human.tsv files for in-scope URS records
-    # so arbitrary gene names, RefSeq NR_..., Ensembl ENSG/ENST, and HGNC IDs resolve.
-    id_mapping_files = [
-        ("MIRBASE", old_raw / "rnacentral" / "id_mapping.mirbase.r28.human.tsv", "r28"),
-        ("PIRBASE", old_raw / "rnacentral" / "id_mapping.pirbase.r28.human.tsv", "r28"),
-        ("GTRNADB", old_raw / "rnacentral" / "id_mapping.gtrnadb.r28.human.tsv", "r28"),
-        ("RFAM", old_raw / "rnacentral" / "id_mapping.rfam.r28.human.tsv", "r28"),
-        ("HGNC", reference_raw / "rnacentral" / "id_mapping.hgnc.human.tsv", "r27"),
-        ("REFSEQ", reference_raw / "rnacentral" / "id_mapping.refseq.human.tsv", "r27"),
-        ("ENSEMBL_GENCODE", reference_raw / "rnacentral" / "id_mapping.ensembl_gencode.human.tsv", "r27"),
-        ("SNODB", reference_raw / "rnacentral" / "id_mapping.snodb.human.tsv", "r27"),
-    ]
-    # Also include URS accessions already loaded from legacy miRNA/tRF adapter
-    all_urs_nodes = dict(urs_to_entity)
-    for acc_val, nid in store.conn.execute(
-        "SELECT a.accession, n.node_id FROM node_accessions a JOIN nodes n USING(node_pk) "
-        "WHERE a.namespace='RNAcentral' AND n.node_type='entity'"
-    ).fetchall():
-        all_urs_nodes.setdefault(normalize_urs(acc_val), nid)
-
-    entity_gene_names = defaultdict(list)
-    for db_tag, map_path, ver in id_mapping_files:
-        if not map_path.exists():
-            continue
-        for mrow in parse_mapping(map_path):
-            urs = mrow["urs"]
-            if urs not in all_urs_nodes:
-                continue
-            nid = all_urs_nodes[urs]
-            ext = mrow["accession"].strip()
-            gname = mrow["name"].strip()
-            src_label = f"RNAcentral {mrow['database']}"
-            if ext and not ext.startswith("URS"):
-                ltype = hgnc_by_id.get(ext, {}).get("locus_type", "") if mrow["database"] == "HGNC" else ""
-                store.alias(ext, nid, "exact", src_label, ver, "database_stated", "yes", ltype)
-            if gname:
-                ltype = hgnc_locus_types.get(gname, "")
-                store.alias(gname, nid, "exact", src_label, ver, "database_stated", "yes", ltype)
-                if gname in hgnc_by_sym and gname not in entity_gene_names[nid]:
-                    entity_gene_names[nid].append(gname)
-
-    # Also attach HGNC fuzzy F1 (prev_symbol / alias_symbol) for every gene symbol on in-scope entities
-    for nid, gnames in list(entity_gene_names.items()):
-        for gname in gnames:
-            hrec = hgnc_by_sym.get(gname)
-            if not hrec:
-                continue
-            for fuzzy_sym in hrec["fuzzy_names"]:
-                store.alias(fuzzy_sym, nid, "fuzzy F1", f"HGNC ({gname})", "hgnc",
-                            "database_stated", "yes", hrec["locus_type"])
+                if item.get("symbol") and item.get("locus_type"):
+                    hgnc_locus_types[item["symbol"]] = item["locus_type"]
 
     for row in selected_rows:
         code = row["pilot_code"]
@@ -534,112 +456,29 @@ def supplement(store: Store, selected_rows, raw_dir: Path, old_raw: Path, refere
             if trna_node:
                 add_class_edge(trna_node[0], "tRNA", "RNA_class", "GtRNAdb hg38", "pilot_v1", row["query_id"])
 
-    # Ensure all GtRNAdb tRNA gene names sharing a mature tRNA sequence (e.g. tRNA-Gly-GCC-1-2..1-5,
-    # tRNA-Trp-CCA-3-2..3-3) are attached as exact aliases on that entity.
-    gtrnadb_fa = old_raw / "gtrnadb" / "hg38-mature-tRNAs.fa"
-    trna_seq_genes = defaultdict(list)
-    if gtrnadb_fa.exists():
-        cur_name = None
-        cur_seq = []
-        with gtrnadb_fa.open(encoding="utf-8", errors="replace") as handle:
-            for line in handle:
-                line = line.strip()
-                if line.startswith(">"):
-                    if cur_name and cur_seq:
-                        trna_seq_genes[norm("".join(cur_seq))].append(cur_name)
-                    m = re.match(r"^>Homo_sapiens_(tRNA-\S+)", line)
-                    cur_name = m.group(1) if m else None
-                    cur_seq = []
-                elif line:
-                    cur_seq.append(line)
-            if cur_name and cur_seq:
-                trna_seq_genes[norm("".join(cur_seq))].append(cur_name)
-        for seq_dna, gnames in trna_seq_genes.items():
-            eid = entity_id(seq_dna)
-            if eid in store.node_pk:
-                for g in gnames:
-                    store.alias(g, eid, "exact", "GtRNAdb hg38 FASTA", "pilot_v1", "database_stated")
-                add_class_edge(eid, "tRNA", "RNA_class", "GtRNAdb hg38", "pilot_v1", gnames[0])
-
-    # T3' (5'-tRF-Gly-GCC): loose F5 matching across both 5'-tRF and 5'-half in MINTbase trf_source.tsv
-    trf_source_path = old_raw / "mintbase" / "trf_source.tsv"
-    if trf_source_path.exists():
-        t3p_label = "5'-tRF-Gly-GCC"
-        fam_gcc = "FAMILY:tRNA:Gly:GCC"
-        if fam_gcc in store.node_pk:
-            store.alias(t3p_label, fam_gcc, "fuzzy F5",
-                        "MINTbase trf_source.tsv (5'-tRF matched loosely, includes 5'-half)",
-                        "pilot_v1", "database_stated")
-        for trow in read_tsv(trf_source_path):
-            subtypes = trow.get("subtypes", "")
-            if "5'-tRF" not in subtypes and "5'-half" not in subtypes:
-                continue
-            p_5trf = trow.get("parent_5_trf", "")
-            p_5half = trow.get("parent_5_half", "")
-            if "GlyGCC" not in p_5trf and "GlyGCC" not in p_5half:
-                continue
-            seq = trow.get("sequence_dna", "")
-            if not seq:
-                continue
-            eid = store.entity(seq, trow.get("source_id", ""))
-            store.accession(eid, trow.get("source_id", ""), "MINTbase export", "pilot_v1")
-            store.alias(trow.get("source_id", ""), eid, "exact", "MINTbase trf_source.tsv", "pilot_v1", "database_stated")
-            store.alias(t3p_label, eid, "fuzzy F5",
-                        "MINTbase trf_source.tsv (5'-tRF matched loosely, includes 5'-half)",
-                        "pilot_v1", "database_stated")
-            add_class_edge(eid, "tRF", "database_RNA_type", "MINTbase export", "pilot_v1", trow.get("source_id", ""))
-            if fam_gcc in store.node_pk:
-                store.edge(eid, "member_of", fam_gcc, "database_RNA_type", "MINTbase trf_source.tsv", "pilot_v1", trow.get("source_id", ""))
-
-    # Gene-symbol queries AND all HGNC symbols on in-scope entities resolve independently
-    # to their own GENCODE gene loci (HGNC -> Ensembl ENSG -> GENCODE).
-    pilot_gene_names = {row["query_id"] for row in selected_rows if not row["query_id"].startswith(("URS", "piR", "tRF", "hsa-"))}
-    all_gene_names = set(pilot_gene_names)
-    all_ensg_ids = set()
-    for gnames in entity_gene_names.values():
-        for g in gnames:
-            all_gene_names.add(g)
-            if g in hgnc_by_sym and hgnc_by_sym[g]["ensembl_gene_id"]:
-                all_ensg_ids.add(hgnc_by_sym[g]["ensembl_gene_id"])
-
+    # Gene-symbol queries resolve to GENCODE gene loci. This keeps transcript
+    # length variants at one biological gene locus without merging sequences.
+    gene_names = [row["query_id"] for row in selected_rows if not row["query_id"].startswith(("URS", "piR", "tRF", "hsa-"))]
     gtf_path = reference_raw / "gencode" / "gencode.v49.basic.annotation.gtf.gz"
-    genes_by_name, genes_by_ensg = parse_gtf_genes(gtf_path, all_gene_names, all_ensg_ids) if gtf_path.exists() else ({}, {})
-
-    def attach_gene_locus(query_sym: str, target_entities):
-        matched_genes = list(genes_by_name.get(query_sym, []))
-        if not matched_genes and query_sym in hgnc_by_sym:
-            ensg = hgnc_by_sym[query_sym]["ensembl_gene_id"].split(".")[0]
-            if ensg:
-                matched_genes = list(genes_by_ensg.get(ensg, []))
-        for gene in matched_genes:
+    genes = parse_gtf_genes(gtf_path, gene_names) if gtf_path.exists() else {}
+    for row in selected_rows:
+        query = row["query_id"]
+        if query not in genes:
+            continue
+        direct_entities = [urs_to_entity[urs] for urs in query_urs(row["pilot_code"], row) if urs in urs_to_entity]
+        for gene in genes[query]:
             locus = f"LOC:{ASSEMBLY}:{gene['chromosome']}:{gene['start']}-{gene['end']}:{gene['strand']}"
-            store.node(locus, "locus", query_sym)
+            store.node(locus, "locus", query)
             store.conn.execute(
                 "INSERT OR IGNORE INTO locus_details(node_pk,assembly,chromosome,start,end,strand) VALUES(?,?,?,?,?,?)",
                 (store.node_pk[locus], ASSEMBLY, gene["chromosome"], gene["start"], gene["end"], gene["strand"]),
             )
-            ltype = hgnc_locus_types.get(query_sym, "")
-            store.alias(query_sym, locus, "exact", f"GENCODE / {gene['gene_id']}", "v49",
-                        "database_stated", "yes", ltype)
-            if query_sym in hgnc_by_sym:
-                for fuzzy_sym in hgnc_by_sym[query_sym]["fuzzy_names"]:
-                    store.alias(fuzzy_sym, locus, "fuzzy F1", f"HGNC ({query_sym}) -> GENCODE", "v49",
-                                "database_stated", "yes", ltype)
-            for node_id in target_entities:
+            store.alias(query, locus, "exact", f"GENCODE / {gene['gene_id']}", "v49",
+                        "database_stated", "yes", hgnc_locus_types.get(query, ""))
+            for node_id in direct_entities:
                 store.edge(node_id, "located_at", locus, "database_record", "GENCODE", "v49", gene["gene_id"])
                 add_class_edge(node_id, gene.get("gene_type", ""), "database_RNA_type",
                                "GENCODE", "v49", f"{gene['gene_id']} ({gene.get('gene_type', '')})")
-
-    for row in selected_rows:
-        query = row["query_id"]
-        if query in pilot_gene_names:
-            direct_entities = [urs_to_entity[urs] for urs in query_urs(row["pilot_code"], row) if urs in urs_to_entity]
-            attach_gene_locus(query, direct_entities)
-
-    for nid, gnames in entity_gene_names.items():
-        for gsym in gnames:
-            if gsym not in pilot_gene_names:
-                attach_gene_locus(gsym, [nid])
 
     # M7: mature miRNA derived from the SNORA2C host RNA.
     host = "URS0000552BBC_9606"
@@ -652,143 +491,107 @@ def supplement(store: Store, selected_rows, raw_dir: Path, old_raw: Path, refere
             store.edge(m7[0], "derived_from", urs_to_entity[host], "literature_supported",
                        "PMC3781368", "selected pilot evidence", "hsa-miR-1291/SNORA2C")
 
-    # Normalize entity canonical_labels cleanly (official gene names first, multi-gene tRNA labels,
-    # otherwise Rfam family · URS · length).
-    pilot_qset = {row["query_id"] for row in selected_rows}
-    for npk, nid, cur_label, length_nt in store.conn.execute(
-        "SELECT n.node_pk, n.node_id, n.canonical_label, d.length_nt "
-        "FROM nodes n JOIN entity_details d USING(node_pk) WHERE n.node_type='entity'"
-    ).fetchall():
-        alias_texts = [r[0] for r in store.conn.execute(
-            "SELECT DISTINCT a.alias_text FROM alias_links al JOIN aliases a USING(alias_id) "
-            "WHERE al.node_pk=? AND al.link_evidence!='unverified'", (npk,)
-        ).fetchall()]
-        trna_genes = sorted({a for a in alias_texts if a.startswith("tRNA-")})
-        hgnc_genes = sorted({a for a in alias_texts if a in hgnc_by_sym})
-        new_label = None
-        if len(trna_genes) > 1:
-            if len(trna_genes) <= 3:
-                prefix = os.path.commonprefix(trna_genes)
-                if prefix.endswith("-"):
-                    suffixes = [g[len(prefix):] for g in trna_genes]
-                    new_label = f"{prefix}{'/'.join(suffixes)}"
-                else:
-                    new_label = "/".join(trna_genes)
-            else:
-                new_label = f"{trna_genes[0]} (+{len(trna_genes) - 1} genes)"
-        elif hgnc_genes and ("species" in (cur_label or "").lower() or (cur_label or "").startswith("Homo sapiens") or cur_label == nid):
-            primary = next((g for g in hgnc_genes if g in pilot_qset), hgnc_genes[0])
-            new_label = f"{primary} (+{len(hgnc_genes) - 1} genes)" if len(hgnc_genes) > 1 else primary
-        elif "species" in (cur_label or "").lower() or (cur_label or "").startswith("Homo sapiens"):
-            rfam_rows = store.conn.execute(
-                "SELECT f.canonical_label FROM edges e JOIN nodes f ON f.node_pk=e.to_node_pk "
-                "WHERE e.from_node_pk=? AND f.node_type='family' AND f.node_id LIKE 'RF%' LIMIT 1",
-                (npk,),
-            ).fetchall()
-            urs_rows = store.conn.execute(
-                "SELECT accession FROM node_accessions WHERE node_pk=? AND namespace='RNAcentral' LIMIT 1",
-                (npk,),
-            ).fetchall()
-            urs_short = urs_rows[0][0].split("_")[0] if urs_rows else nid
-            if rfam_rows:
-                new_label = f"{rfam_rows[0][0]} · {urs_short} · {length_nt} nt"
-            else:
-                pir_aliases = [a for a in alias_texts if a.startswith("piR-")]
-                new_label = f"{pir_aliases[0]} · {urs_short}" if pir_aliases else f"{urs_short} · {length_nt} nt"
-        if new_label:
-            store.conn.execute("UPDATE nodes SET canonical_label=? WHERE node_pk=?", (new_label, npk))
-
-    # Same-level Locus <-> Locus relationships (same chromosome and strand):
-    # contains (outer -> inner) vs overlaps (partial overlap, neither contains the other).
+    # Coordinate-derived overlaps among selected loci.
     loci = store.conn.execute(
         "SELECT n.node_id,l.chromosome,l.start,l.end,l.strand FROM nodes n JOIN locus_details l USING(node_pk)"
     ).fetchall()
     for i, left in enumerate(loci):
         for right in loci[i + 1:]:
-            if left[0] == right[0] or left[1] != right[1] or left[4] != right[4]:
-                continue
-            l_start, l_end = left[2], left[3]
-            r_start, r_end = right[2], right[3]
-            if not (l_start < r_end and r_start < l_end):
-                continue
-            if l_start <= r_start and l_end >= r_end:
-                store.edge(left[0], "contains", right[0], "calculated_from_coordinates",
-                           "Pilot builder", RELEASE_ID, details={"assembly": ASSEMBLY})
-            elif r_start <= l_start and r_end >= l_end:
-                store.edge(right[0], "contains", left[0], "calculated_from_coordinates",
-                           "Pilot builder", RELEASE_ID, details={"assembly": ASSEMBLY})
-            else:
+            if left[1] == right[1] and left[2] < right[3] and right[2] < left[3] and left[0] != right[0]:
                 start, end = sorted((left[0], right[0]))
-                store.edge(start, "overlaps", end, "calculated_from_coordinates",
-                           "Pilot builder", RELEASE_ID, details={"assembly": ASSEMBLY})
-
-    # Same-level Entity <-> Entity subsequence_of (short -> long when no derived_from edge exists).
-    derived_pairs = {
-        (r[0], r[1]) for r in store.conn.execute(
-            "SELECT from_node_pk, to_node_pk FROM edges WHERE edge_type='derived_from'"
-        ).fetchall()
-    }
-    trf_pks = {
-        r[0] for r in store.conn.execute(
-            "SELECT e.from_node_pk FROM edges e JOIN nodes c ON c.node_pk=e.to_node_pk "
-            "WHERE c.node_id='CLASS:tRF'"
-        ).fetchall()
-    }
-    trna_pks = {
-        r[0] for r in store.conn.execute(
-            "SELECT e.from_node_pk FROM edges e JOIN nodes c ON c.node_pk=e.to_node_pk "
-            "WHERE c.node_id='CLASS:tRNA'"
-        ).fetchall()
-    }
-    entities = store.conn.execute(
-        "SELECT n.node_pk, n.node_id, d.sequence_dna, d.length_nt "
-        "FROM nodes n JOIN entity_details d USING(node_pk) ORDER BY d.length_nt"
-    ).fetchall()
-    for i, short_ent in enumerate(entities):
-        s_pk, s_id, s_seq, s_len = short_ent
-        if s_len < 15:
-            continue
-        for long_ent in entities[i + 1:]:
-            l_pk, l_id, l_seq, l_len = long_ent
-            if l_len <= s_len:
-                continue
-            if (s_pk, l_pk) in derived_pairs or (l_pk, s_pk) in derived_pairs:
-                continue
-            if s_pk in trf_pks and l_pk in trna_pks:
-                continue
-            pos = l_seq.find(s_seq)
-            if pos != -1:
-                store.edge(
-                    s_id, "subsequence_of", l_id, "exact_sequence_match",
-                    "Pilot builder", RELEASE_ID,
-                    details={"fragment_start": str(pos + 1), "fragment_end": str(pos + s_len)},
-                )
+                store.edge(start, "overlaps", end, "calculated_from_coordinates", "Pilot builder", RELEASE_ID,
+                           details={"assembly": ASSEMBLY})
     return urs_to_entity
+
+
+def graph_candidates(conn, query_id):
+    direct = conn.execute(
+        "SELECT DISTINCT n.node_pk,n.node_id,n.node_type,al.match_type FROM aliases a "
+        "JOIN alias_links al USING(alias_id) JOIN nodes n USING(node_pk) "
+        "WHERE a.alias_text=? AND al.link_evidence!='unverified' AND al.in_scope='yes'",
+        (query_id,),
+    ).fetchall()
+    result = {level: {} for level in LEVELS}
+    match_types = {row[3] for row in direct}
+    for pk, node_id, node_type, _ in direct:
+        result[node_type][pk] = (node_id, True, f"{query_id} -> alias -> {node_id}")
+    direct_entities = [row for row in direct if row[2] == "entity"]
+    entity_pks = [row[0] for row in direct_entities]
+    if entity_pks:
+        placeholders = ",".join("?" for _ in entity_pks)
+        parents = conn.execute(
+            f"SELECT DISTINCT n.node_pk,n.node_id,MAX(CASE WHEN ev.source_name LIKE 'miRBase%' THEN 1 ELSE 0 END) "
+            f"FROM edges e JOIN nodes n ON n.node_pk=e.to_node_pk LEFT JOIN edge_evidence ev USING(edge_id) "
+            f"WHERE e.from_node_pk IN ({placeholders}) AND e.edge_type='derived_from' AND n.node_type='entity' "
+            f"GROUP BY n.node_pk,n.node_id",
+            entity_pks,
+        ).fetchall()
+        parent_pks = [row[0] for row in parents]
+
+        direct_classes = conn.execute(
+            f"SELECT COUNT(DISTINCT e.to_node_pk) FROM edges e JOIN nodes n ON n.node_pk=e.to_node_pk "
+            f"WHERE e.from_node_pk IN ({placeholders}) AND e.edge_type IN ('member_of','associated_with_class') "
+            f"AND n.node_type='class'",
+            entity_pks,
+        ).fetchone()[0]
+        primary_parent_pks = [row[0] for row in parents if row[2]]
+        locus_parent_pks = primary_parent_pks if direct_classes == 1 and primary_parent_pks else parent_pks
+
+        # A directly matched gene locus takes precedence. Otherwise use parent/
+        # precursor loci when present; only fall back to the direct entity locus.
+        if not result["locus"]:
+            locus_sources = locus_parent_pks or entity_pks
+            placeholders2 = ",".join("?" for _ in locus_sources)
+            loci = conn.execute(
+                f"SELECT DISTINCT n.node_pk,n.node_id FROM edges e JOIN nodes n ON n.node_pk=e.to_node_pk "
+                f"WHERE e.from_node_pk IN ({placeholders2}) AND e.edge_type='located_at' AND n.node_type='locus'",
+                locus_sources,
+            ).fetchall()
+            for pk, node_id in loci:
+                source = "parent/precursor" if locus_parent_pks else "entity"
+                result["locus"][pk] = (node_id, False, f"{query_id} -> {source} -located_at-> {node_id}")
+
+        family_sources = entity_pks + parent_pks
+        if family_sources:
+            placeholders3 = ",".join("?" for _ in family_sources)
+            families = conn.execute(
+                f"SELECT DISTINCT n.node_pk,n.node_id FROM edges e JOIN nodes n ON n.node_pk=e.to_node_pk "
+                f"WHERE e.from_node_pk IN ({placeholders3}) AND e.edge_type='member_of' AND n.node_type='family'",
+                family_sources,
+            ).fetchall()
+            for pk, node_id in families:
+                result["family"].setdefault(pk, (node_id, False, f"{query_id} -> member_of -> {node_id}"))
+
+        classes = conn.execute(
+            f"SELECT DISTINCT n.node_pk,n.node_id FROM edges e JOIN nodes n ON n.node_pk=e.to_node_pk "
+            f"WHERE e.from_node_pk IN ({placeholders}) AND e.edge_type IN ('member_of','associated_with_class') "
+            f"AND n.node_type='class'",
+            entity_pks,
+        ).fetchall()
+        for pk, node_id in classes:
+            result["class"].setdefault(pk, (node_id, False, f"{query_id} -> class -> {node_id}"))
+    match_type = "exact" if "exact" in match_types else "; ".join(sorted(match_types)) or "exact"
+    return result, match_type
 
 
 def build_resolutions(store: Store, selected_rows):
     conn = store.conn
-    extra_rows = [
-        {"pilot_code": "T1'", "query_id": "trna6_TrpCCA_12", "rna_class": "tRNA", "test_case": "Appendix B extra parent tRNA label"},
-        {"pilot_code": "T3'", "query_id": "5'-tRF-Gly-GCC", "rna_class": "tRF", "test_case": "Appendix B extra F5 descriptive tRF"},
-    ]
-    all_rows = list(selected_rows) + [
-        r for r in extra_rows if not any(x["pilot_code"] == r["pilot_code"] for x in selected_rows)
-    ]
-    for row in all_rows:
+    for row in selected_rows:
         code, query = row["pilot_code"], row["query_id"]
         conn.execute(
             "INSERT INTO pilot_queries(pilot_code,query_id,expected_rna_class,test_case,release_id) VALUES(?,?,?,?,?)",
             (code, query, row["rna_class"], row["test_case"], RELEASE_ID),
         )
-        candidates, resolutions, _ = resolve_query(conn, query)
+        candidates, match_type = graph_candidates(conn, query)
         for level in LEVELS:
-            res = resolutions[level]
+            values = candidates[level]
+            count = len(values)
+            status = "unmappable" if count == 0 else "unique" if count == 1 else "ambiguous"
             conn.execute(
                 "INSERT INTO query_resolutions(pilot_code,resolution_level,resolution_status,match_type,candidate_count) VALUES(?,?,?,?,?)",
-                (code, level, res["resolution_status"], res["match_type"], res["candidate_count"]),
+                (code, level, status, match_type, count),
             )
-            for pk, (_, direct, path) in candidates[level].items():
+            for pk, (_, direct, path) in values.items():
                 conn.execute(
                     "INSERT INTO query_candidates(pilot_code,resolution_level,node_pk,direct_match,path) VALUES(?,?,?,?,?)",
                     (code, level, pk, int(direct), path),
@@ -876,8 +679,8 @@ def validate(conn):
         checks[f"{code.lower()}_locus_candidates"] = actual
         if actual != expected:
             failures.append(f"{code} expected {expected} loci, found {actual}")
-    if checks["pilot_query_count"] != 33: failures.append("expected 33 Pilot queries (31 + T1' + T3')")
-    if checks["query_resolution_rows"] != 132: failures.append("expected 132 query resolution rows")
+    if checks["pilot_query_count"] != 31: failures.append("expected 31 Pilot queries")
+    if checks["query_resolution_rows"] != 124: failures.append("expected 124 query resolution rows")
     if checks["cca_required_edges"] < 3: failures.append("expected at least three CCA-dependent relationship evidence rows")
     for key in ("missing_entity_details", "non_md5_entity_ids", "fuzzy_in_resolution_status",
                 "t6_bad_pir33519_alias", "foreign_key_errors"):

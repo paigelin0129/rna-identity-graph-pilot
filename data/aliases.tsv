@@ -119,514 +119,41 @@ alias	node_id	match_type	source	link_evidence	in_scope	target_locus_type
 5'-tRF-Gly-GCC	ENT:fc73e851e65dbf9afab8fec8a844a801	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
 5'-tRF-Gly-GCC	ENT:fed56b204b032545a4c2343c45c72ade	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
 5'-tRF-Gly-GCC	ENT:fedf74cf6489b9b754d2525a742dfc6b	fuzzy F5	pilot_v1 / MINTbase GlyGCC parent annotation	database_stated	yes	
-5'-tRF-Gly-GCC	FAMILY:tRNA:Gly:GCC	fuzzy F5	pilot_v1 / MINTbase trf_source.tsv (5'-tRF matched loosely, includes 5'-half)	database_stated	yes	
-ACA34	ENT:9bd3e84e09634403b9eec9f130fd0d03	fuzzy F1	hgnc / HGNC (SNORA2C)	database_stated	yes	RNA, small nucleolar
-ACA34	LOC:GRCh38:chr12:48654381-48654518:-	fuzzy F1	v49 / HGNC (SNORA2C) -> GENCODE	database_stated	yes	RNA, small nucleolar
-CM000679.2/59841266-59841337	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral RFAM	database_stated	yes	
-E1	ENT:b7fa4891b427e54f7ea479b98693a49c	fuzzy F1	hgnc / HGNC (SNORA73A)	database_stated	yes	RNA, small nucleolar
-E1	LOC:GRCh38:chr1:28507365-28507571:+	fuzzy F1	v49 / HGNC (SNORA73A) -> GENCODE	database_stated	yes	RNA, small nucleolar
-E1-7	ENT:b7fa4891b427e54f7ea479b98693a49c	fuzzy F1	hgnc / HGNC (SNORA73A)	database_stated	yes	RNA, small nucleolar
-E1-7	LOC:GRCh38:chr1:28507365-28507571:+	fuzzy F1	v49 / HGNC (SNORA73A) -> GENCODE	database_stated	yes	RNA, small nucleolar
-E1b	ENT:b7fa4891b427e54f7ea479b98693a49c	fuzzy F1	hgnc / HGNC (SNORA73A)	database_stated	yes	RNA, small nucleolar
-E1b	LOC:GRCh38:chr1:28507365-28507571:+	fuzzy F1	v49 / HGNC (SNORA73A) -> GENCODE	database_stated	yes	RNA, small nucleolar
-ENSG00000200463.2	ENT:e8c0486009ac77e699b5c347b75c8d80	exact	r27 / RNAcentral ENSEMBL_GENCODE	database_stated	yes	
-ENSG00000263934.5	ENT:157bc2a6fd815ea6e63a873bd648662e	exact	r27 / RNAcentral ENSEMBL_GENCODE	database_stated	yes	
-ENSG00000264229.2	ENT:3508eccc0ac006a5f21139271f0543b4	exact	r27 / RNAcentral ENSEMBL_GENCODE	database_stated	yes	
-ENSG00000274585.2	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	exact	r27 / RNAcentral ENSEMBL_GENCODE	database_stated	yes	
-ENST00000363593	ENT:e8c0486009ac77e699b5c347b75c8d80	exact	r27 / RNAcentral ENSEMBL_GENCODE	database_stated	yes	
-ENST00000580972	ENT:3508eccc0ac006a5f21139271f0543b4	exact	r27 / RNAcentral ENSEMBL_GENCODE	database_stated	yes	
-ENST00000584923	ENT:157bc2a6fd815ea6e63a873bd648662e	exact	r27 / RNAcentral ENSEMBL_GENCODE	database_stated	yes	
-ENST00000618664	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	exact	r27 / RNAcentral ENSEMBL_GENCODE	database_stated	yes	
-GTRNADB:tRNA-Ala-AGC-1-1:CM000668.1:28763741-28763812	ENT:e4498bf247c540da2e30c9bdd8e0bc5f	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Ala-AGC-1-1:CM000668.2:28795964-28796035	ENT:e4498bf247c540da2e30c9bdd8e0bc5f	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Glu-TTC-1-1:CM000664.1:131094701-131094772	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Glu-TTC-1-1:CM000664.2:130337128-130337199	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Glu-TTC-1-2:CM000675.1:41634874-41634945	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Glu-TTC-1-2:CM000675.2:41060738-41060809	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Glu-TTC-2-1:CM000675.1:45492062-45492133	ENT:1ad53db5d790819d20741b020e34c05d	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Glu-TTC-2-1:CM000675.2:44917927-44917998	ENT:1ad53db5d790819d20741b020e34c05d	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Glu-TTC-2-2:CM000677.1:26327381-26327452	ENT:1ad53db5d790819d20741b020e34c05d	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Glu-TTC-2-2:CM000677.2:26082234-26082305	ENT:1ad53db5d790819d20741b020e34c05d	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-CCC-1-1:CM000663.1:16872434-16872504	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-CCC-1-1:CM000663.2:16545939-16546009	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-CCC-1-2:CM000663.1:17188416-17188486	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-CCC-1-2:CM000663.2:16861921-16861991	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-1-1:CM000663.1:161413094-161413164	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-1-1:CM000663.2:161443304-161443374	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-1-2:CM000663.1:161420467-161420537	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-1-2:CM000663.2:161450677-161450747	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-1-3:CM000663.1:161427898-161427968	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-1-3:CM000663.2:161458108-161458178	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-1-4:CM000663.1:161435258-161435328	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-1-4:CM000663.2:161465468-161465538	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-1-5:CM000683.1:18827107-18827177	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-1-5:CM000683.2:17454789-17454859	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-1:CM000663.1:161493637-161493707	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-1:CM000663.2:161523847-161523917	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-2:CM000664.1:157257659-157257729	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-2:CM000664.2:156401147-156401217	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-3:CM000668.1:27870686-27870756	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-3:CM000668.2:27902908-27902978	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-4:CM000678.1:70812942-70813012	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-4:CM000678.2:70779039-70779109	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-5:CM000678.1:70823410-70823480	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-5:CM000678.2:70789507-70789577	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-6:CM000679.1:8029064-8029134	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-2-6:CM000679.2:8125746-8125816	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-3-1:CM000678.1:70812114-70812184	ENT:cccc9a70ba5c1e161a8973a60371d855	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-3-1:CM000678.2:70778211-70778281	ENT:cccc9a70ba5c1e161a8973a60371d855	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-5-1:CM000678.1:70822597-70822667	ENT:30449037d673bc210d942d31a124c260	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Gly-GCC-5-1:CM000678.2:70788694-70788764	ENT:30449037d673bc210d942d31a124c260	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Leu-TAA-1-1:CM000668.1:144537684-144537766	ENT:700b5b0f1a068d92e621d12af8076a78	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Leu-TAA-1-1:CM000668.2:144216547-144216629	ENT:700b5b0f1a068d92e621d12af8076a78	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Lys-TTT-2-1:CM000673.1:122430655-122430727	ENT:7f281fb4f2a773c019354c9c54714957	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Lys-TTT-2-1:CM000673.2:122559947-122560019	ENT:7f281fb4f2a773c019354c9c54714957	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Lys-TTT-4-1:CM000668.1:27559593-27559665	ENT:cda9fd2611ce43f1639b02ad8b83c089	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Lys-TTT-4-1:CM000668.2:27591814-27591886	ENT:cda9fd2611ce43f1639b02ad8b83c089	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Lys-TTT-7-1:CM000668.1:28715521-28715593	ENT:82916a094fb5799c8aeeea6ba46d7709	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Lys-TTT-7-1:CM000668.2:28747744-28747816	ENT:82916a094fb5799c8aeeea6ba46d7709	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Trp-CCA-1-1:CM000679.1:8124187-8124258	ENT:426c454e7a73e4eabaed30b3ff40ceaa	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Trp-CCA-1-1:CM000679.2:8220869-8220940	ENT:426c454e7a73e4eabaed30b3ff40ceaa	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Trp-CCA-3-1:CM000668.1:26319330-26319401	ENT:9babd369a04344a41fddc0750bbdd300	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Trp-CCA-3-1:CM000668.2:26319102-26319173	ENT:9babd369a04344a41fddc0750bbdd300	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Trp-CCA-3-2:CM000668.1:26331672-26331743	ENT:9babd369a04344a41fddc0750bbdd300	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Trp-CCA-3-2:CM000668.2:26331444-26331515	ENT:9babd369a04344a41fddc0750bbdd300	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Trp-CCA-3-3:CM000679.1:8089676-8089747	ENT:9babd369a04344a41fddc0750bbdd300	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Trp-CCA-3-3:CM000679.2:8186358-8186429	ENT:9babd369a04344a41fddc0750bbdd300	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Trp-CCA-4-1:CM000674.1:98898030-98898101	ENT:d4ccefe6933f7cfa438525f011c5893d	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Trp-CCA-4-1:CM000674.2:98504252-98504323	ENT:d4ccefe6933f7cfa438525f011c5893d	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Val-AAC-2-1:CM000667.1:180615416-180615488	ENT:c17c36c618b44e3b9f092b0981012fe9	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-GTRNADB:tRNA-Val-AAC-2-1:CM000667.2:181188416-181188488	ENT:c17c36c618b44e3b9f092b0981012fe9	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-HGNC:10115	ENT:b7fa4891b427e54f7ea479b98693a49c	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nucleolar
-HGNC:10120	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:10123	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:10128	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:10130	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:10142	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:10227	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:12273	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:12282	ENT:cccc9a70ba5c1e161a8973a60371d855	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:31476	ENT:901fd71c8004395945bb76810f14cd16	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-HGNC:31477	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-HGNC:31478	ENT:417a26476391105090834971886bccc0	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-HGNC:31480	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-HGNC:31586	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-HGNC:32624	ENT:9bd3e84e09634403b9eec9f130fd0d03	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nucleolar
-HGNC:32952	ENT:e8c0486009ac77e699b5c347b75c8d80	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nucleolar
-HGNC:33189	ENT:f98e395e816372f4b5a814213381d2fa	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nucleolar
-HGNC:34016	ENT:3508eccc0ac006a5f21139271f0543b4	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:34269	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:34270	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:34533	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34543	ENT:c17c36c618b44e3b9f092b0981012fe9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34589	ENT:1ad53db5d790819d20741b020e34c05d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34607	ENT:9babd369a04344a41fddc0750bbdd300	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34612	ENT:cda9fd2611ce43f1639b02ad8b83c089	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34622	ENT:1ad53db5d790819d20741b020e34c05d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34674	ENT:9babd369a04344a41fddc0750bbdd300	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34685	ENT:426c454e7a73e4eabaed30b3ff40ceaa	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34722	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34725	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34733	ENT:d4ccefe6933f7cfa438525f011c5893d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34771	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34783	ENT:30449037d673bc210d942d31a124c260	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34793	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34815	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34850	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34860	ENT:7f281fb4f2a773c019354c9c54714957	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34864	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34880	ENT:700b5b0f1a068d92e621d12af8076a78	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34881	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34900	ENT:82916a094fb5799c8aeeea6ba46d7709	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34901	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34914	ENT:e4498bf247c540da2e30c9bdd8e0bc5f	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34934	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34948	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:34987	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:35006	ENT:9babd369a04344a41fddc0750bbdd300	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:35284	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-HGNC:37496	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:38186	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-HGNC:38580	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HGNC:54433	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-HGNC:7497	ENT:8d1ab517c33e8d68d4e03149eb143f92	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-HSD1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-1)	database_stated	yes	RNA, small nuclear
-HSD1	LOC:GRCh38:chr1:16514121-16514285:-	fuzzy F1	v49 / HGNC (RNU1-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-HSD2	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-HSD2	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-HSD4	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-3)	database_stated	yes	RNA, small nuclear
-HSD4	LOC:GRCh38:chr1:16666784-16666948:-	fuzzy F1	v49 / HGNC (RNU1-3) -> GENCODE	database_stated	yes	RNA, small nuclear
-HSD5	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-HSD5	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-HSD6	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-HSD6	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-HSD7	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-HSD7	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-HU1-1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-1)	database_stated	yes	RNA, small nuclear
-HU1-1	LOC:GRCh38:chr1:16514121-16514285:-	fuzzy F1	v49 / HGNC (RNU1-1) -> GENCODE	database_stated	yes	RNA, small nuclear
 MI0000060	ENT:901fd71c8004395945bb76810f14cd16	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MI0000060	ENT:901fd71c8004395945bb76810f14cd16	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MI0000061	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MI0000061	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MI0000062	ENT:417a26476391105090834971886bccc0	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MI0000062	ENT:417a26476391105090834971886bccc0	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MI0000064	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MI0000064	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MI0000077	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MI0000077	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MI0006353	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MI0006353	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MI0006410	ENT:c6910069653dd668f93cef53fe895d69	fuzzy F3	pilot_v1 / miRBase v22 miRNA.dead	database_stated	yes	
 MI0015894	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MI0015894	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MIMAT0000062	ENT:db572b223186b5235717611349648129	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MIMAT0000062	ENT:db572b223186b5235717611349648129	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MIMAT0000064	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MIMAT0000064	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MIMAT0000076	ENT:d756582054416f2ee642c29499f47263	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MIMAT0000076	ENT:d756582054416f2ee642c29499f47263	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MIMAT0004494	ENT:b28e649898792e91e7fced22caec8052	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MIMAT0004494	ENT:b28e649898792e91e7fced22caec8052	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MIMAT0005881	ENT:4807633457dd564579a0d5766e8376ce	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MIMAT0005881	ENT:4807633457dd564579a0d5766e8376ce	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 MIMAT0005927	ENT:c6910069653dd668f93cef53fe895d69	fuzzy F3	pilot_v1 / selected_ids.tsv	database_stated	yes	
 MIMAT0016916	ENT:50ff8186605351ff267b58b9335dabd3	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-MIMAT0016916	ENT:50ff8186605351ff267b58b9335dabd3	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
-MIR-21	ENT:b28e649898792e91e7fced22caec8052	fuzzy F1	hgnc / HGNC (MIR21)	database_stated	yes	RNA, micro
-MIR-21	ENT:d028b647b1fa787b0c3360c9ef01054a	fuzzy F1	hgnc / HGNC (MIR21)	database_stated	yes	RNA, micro
-MIR-21	ENT:d756582054416f2ee642c29499f47263	fuzzy F1	hgnc / HGNC (MIR21)	database_stated	yes	RNA, micro
-MIR-21	LOC:GRCh38:chr17:59841265-59841337:+	fuzzy F1	v49 / HGNC (MIR21) -> GENCODE	database_stated	yes	RNA, micro
-MIR1291	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-MIR1291	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIR1291	ENT:4807633457dd564579a0d5766e8376ce	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIR1291	LOC:GRCh38:chr12:48654443-48654530:-	exact	v49 / GENCODE / ENSG00000281842.2	database_stated	yes	RNA, micro
-MIR21	ENT:b28e649898792e91e7fced22caec8052	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIR21	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-MIR21	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIR21	ENT:d756582054416f2ee642c29499f47263	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIR21	LOC:GRCh38:chr17:59841265-59841337:+	exact	v49 / GENCODE / ENSG00000284190.1	database_stated	yes	RNA, micro
-MIR4286	ENT:50ff8186605351ff267b58b9335dabd3	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIR4286	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-MIR4286	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIR4286	LOC:GRCh38:chr8:10666977-10667070:+	exact	v49 / GENCODE / ENSG00000263762.1	database_stated	yes	RNA, micro
-MIRLET7A1	ENT:901fd71c8004395945bb76810f14cd16	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-MIRLET7A1	ENT:901fd71c8004395945bb76810f14cd16	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIRLET7A1	ENT:db572b223186b5235717611349648129	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIRLET7A1	LOC:GRCh38:chr9:94175956-94176036:+	exact	v49 / GENCODE / ENSG00000199165.3	database_stated	yes	RNA, micro
-MIRLET7A2	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-MIRLET7A2	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIRLET7A2	ENT:db572b223186b5235717611349648129	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIRLET7A2	LOC:GRCh38:chr11:122146521-122146593:-	exact	v49 / GENCODE / ENSG00000198975.2	database_stated	yes	RNA, micro
-MIRLET7A3	ENT:417a26476391105090834971886bccc0	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-MIRLET7A3	ENT:417a26476391105090834971886bccc0	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIRLET7A3	ENT:db572b223186b5235717611349648129	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIRLET7A3	LOC:GRCh38:chr22:46112748-46112822:+	exact	v49 / GENCODE / ENSG00000283990.1	database_stated	yes	RNA, micro
-MIRLET7C	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, micro
-MIRLET7C	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIRLET7C	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, micro
-MIRLET7C	LOC:GRCh38:chr21:16539827-16539911:+	exact	v49 / GENCODE / ENSG00000199030.2	database_stated	yes	RNA, micro
-MIRN1291	ENT:156b22e4f4c73343b5f030ea3cc61a9b	fuzzy F1	hgnc / HGNC (MIR1291)	database_stated	yes	RNA, micro
-MIRN1291	ENT:4807633457dd564579a0d5766e8376ce	fuzzy F1	hgnc / HGNC (MIR1291)	database_stated	yes	RNA, micro
-MIRN1291	LOC:GRCh38:chr12:48654443-48654530:-	fuzzy F1	v49 / HGNC (MIR1291) -> GENCODE	database_stated	yes	RNA, micro
-MIRN21	ENT:b28e649898792e91e7fced22caec8052	fuzzy F1	hgnc / HGNC (MIR21)	database_stated	yes	RNA, micro
-MIRN21	ENT:d028b647b1fa787b0c3360c9ef01054a	fuzzy F1	hgnc / HGNC (MIR21)	database_stated	yes	RNA, micro
-MIRN21	ENT:d756582054416f2ee642c29499f47263	fuzzy F1	hgnc / HGNC (MIR21)	database_stated	yes	RNA, micro
-MIRN21	LOC:GRCh38:chr17:59841265-59841337:+	fuzzy F1	v49 / HGNC (MIR21) -> GENCODE	database_stated	yes	RNA, micro
-MIRNLET7A1	ENT:901fd71c8004395945bb76810f14cd16	fuzzy F1	hgnc / HGNC (MIRLET7A1)	database_stated	yes	RNA, micro
-MIRNLET7A1	ENT:db572b223186b5235717611349648129	fuzzy F1	hgnc / HGNC (MIRLET7A1)	database_stated	yes	RNA, micro
-MIRNLET7A1	LOC:GRCh38:chr9:94175956-94176036:+	fuzzy F1	v49 / HGNC (MIRLET7A1) -> GENCODE	database_stated	yes	RNA, micro
-MIRNLET7A2	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	fuzzy F1	hgnc / HGNC (MIRLET7A2)	database_stated	yes	RNA, micro
-MIRNLET7A2	ENT:db572b223186b5235717611349648129	fuzzy F1	hgnc / HGNC (MIRLET7A2)	database_stated	yes	RNA, micro
-MIRNLET7A2	LOC:GRCh38:chr11:122146521-122146593:-	fuzzy F1	v49 / HGNC (MIRLET7A2) -> GENCODE	database_stated	yes	RNA, micro
-MIRNLET7A3	ENT:417a26476391105090834971886bccc0	fuzzy F1	hgnc / HGNC (MIRLET7A3)	database_stated	yes	RNA, micro
-MIRNLET7A3	ENT:db572b223186b5235717611349648129	fuzzy F1	hgnc / HGNC (MIRLET7A3)	database_stated	yes	RNA, micro
-MIRNLET7A3	LOC:GRCh38:chr22:46112748-46112822:+	fuzzy F1	v49 / HGNC (MIRLET7A3) -> GENCODE	database_stated	yes	RNA, micro
-MIRNLET7C	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	fuzzy F1	hgnc / HGNC (MIRLET7C)	database_stated	yes	RNA, micro
-MIRNLET7C	ENT:f27d4ca52d46729decf5dc01a45a11d5	fuzzy F1	hgnc / HGNC (MIRLET7C)	database_stated	yes	RNA, micro
-MIRNLET7C	LOC:GRCh38:chr21:16539827-16539911:+	fuzzy F1	v49 / HGNC (MIRLET7C) -> GENCODE	database_stated	yes	RNA, micro
-MT-TS1	ENT:8d1ab517c33e8d68d4e03149eb143f92	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
 MT-TS1	LOC:GRCh38:chrM:7445-7514:-	exact	pilot_v1 / Ensembl REST GRCh38 MT-TS1	database_stated	yes	
-MT-TS1	LOC:GRCh38:chrM:7445-7514:-	exact	v49 / GENCODE / ENSG00000210151.2	database_stated	yes	RNA, transfer
-MTTS1	ENT:8d1ab517c33e8d68d4e03149eb143f92	fuzzy F1	hgnc / HGNC (MT-TS1)	database_stated	yes	RNA, transfer
-MTTS1	LOC:GRCh38:chrM:7445-7514:-	fuzzy F1	v49 / HGNC (MT-TS1) -> GENCODE	database_stated	yes	RNA, transfer
-NR_002716	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_002907	ENT:b7fa4891b427e54f7ea479b98693a49c	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_002968	ENT:9bd3e84e09634403b9eec9f130fd0d03	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_004394	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_004400	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_004408	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_004421	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_004427	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_004430	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_006880	ENT:f98e395e816372f4b5a814213381d2fa	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_023343	ENT:3508eccc0ac006a5f21139271f0543b4	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029476	ENT:901fd71c8004395945bb76810f14cd16	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029476	ENT:db572b223186b5235717611349648129	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029477	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029477	ENT:db572b223186b5235717611349648129	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029478	ENT:417a26476391105090834971886bccc0	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029478	ENT:db572b223186b5235717611349648129	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029480	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029480	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029493	ENT:b28e649898792e91e7fced22caec8052	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029493	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_029493	ENT:d756582054416f2ee642c29499f47263	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_031623	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_031623	ENT:4807633457dd564579a0d5766e8376ce	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_033294	ENT:e8c0486009ac77e699b5c347b75c8d80	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_036248	ENT:50ff8186605351ff267b58b9335dabd3	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_036248	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_104080	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-NR_125730	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral REFSEQ	database_stated	yes	
-RF00003	ENT:2336895cc7c850607376af972ac85408	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00003	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00004	ENT:ad51a06a56c4444bb76240427faddd97	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00004	ENT:f1751e6b107aa5c944da23641a150354	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:1ad53db5d790819d20741b020e34c05d	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:30449037d673bc210d942d31a124c260	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:426c454e7a73e4eabaed30b3ff40ceaa	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:700b5b0f1a068d92e621d12af8076a78	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:7f281fb4f2a773c019354c9c54714957	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:82916a094fb5799c8aeeea6ba46d7709	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:9babd369a04344a41fddc0750bbdd300	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:c17c36c618b44e3b9f092b0981012fe9	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:cccc9a70ba5c1e161a8973a60371d855	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:cda9fd2611ce43f1639b02ad8b83c089	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:d4ccefe6933f7cfa438525f011c5893d	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:e4498bf247c540da2e30c9bdd8e0bc5f	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00005	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00012	ENT:f98e395e816372f4b5a814213381d2fa	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00026	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00045	ENT:540cc15ecc755d892f2bad3d10388338	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00096	ENT:35c6f164d802a39726e1b4542df51d42	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00096	ENT:51ad7bb461cc804202c84884418bb4d9	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00096	ENT:acfbe17d44f13822b0dfedcb48e588bc	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00218	ENT:f9fa9faa948306b3d09014ef5b034e37	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00273	ENT:3a7db4198b7bccacf3a79c9f97e09209	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00410	ENT:9bd3e84e09634403b9eec9f130fd0d03	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RF00658	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral RFAM	database_stated	yes	
-RNE1	ENT:b7fa4891b427e54f7ea479b98693a49c	fuzzy F1	hgnc / HGNC (SNORA73A)	database_stated	yes	RNA, small nucleolar
-RNE1	LOC:GRCh38:chr1:28507365-28507571:+	fuzzy F1	v49 / HGNC (SNORA73A) -> GENCODE	database_stated	yes	RNA, small nucleolar
-RNU1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-1)	database_stated	yes	RNA, small nuclear
-RNU1	LOC:GRCh38:chr1:16514121-16514285:-	fuzzy F1	v49 / HGNC (RNU1-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1-1	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNU1-1	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nuclear
 RNU1-1	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nuclear
 RNU1-1	LOC:GRCh38:chr1:16514121-16514285:-	exact	v49 / GENCODE / ENSG00000206652.1	database_stated	yes	RNA, small nuclear
-RNU1-2	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNU1-2	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nuclear
-RNU1-2	LOC:GRCh38:chr1:16895979-16896143:+	exact	v49 / GENCODE / ENSG00000207005.1	database_stated	yes	RNA, small nuclear
-RNU1-25	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNVU1-18)	database_stated	yes	RNA, small nuclear
-RNU1-25	LOC:GRCh38:chr1:143729406-143729570:-	fuzzy F1	v49 / HGNC (RNVU1-18) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1-25P	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNVU1-18)	database_stated	yes	RNA, small nuclear
-RNU1-25P	LOC:GRCh38:chr1:143729406-143729570:-	fuzzy F1	v49 / HGNC (RNVU1-18) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1-3	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNU1-3	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nuclear
-RNU1-3	LOC:GRCh38:chr1:16666784-16666948:-	exact	v49 / GENCODE / ENSG00000207513.1	database_stated	yes	RNA, small nuclear
-RNU1-4	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNU1-4	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nuclear
-RNU1-4	LOC:GRCh38:chr1:16740515-16740679:+	exact	v49 / GENCODE / ENSG00000207389.1	database_stated	yes	RNA, small nuclear
-RNU1-5	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNVU1-18)	database_stated	yes	RNA, small nuclear
-RNU1-5	LOC:GRCh38:chr1:143729406-143729570:-	fuzzy F1	v49 / HGNC (RNVU1-18) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU17A	ENT:b7fa4891b427e54f7ea479b98693a49c	fuzzy F1	hgnc / HGNC (SNORA73A)	database_stated	yes	RNA, small nucleolar
-RNU17A	LOC:GRCh38:chr1:28507365-28507571:+	fuzzy F1	v49 / HGNC (SNORA73A) -> GENCODE	database_stated	yes	RNA, small nucleolar
-RNU1A	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-1)	database_stated	yes	RNA, small nuclear
-RNU1A	LOC:GRCh38:chr1:16514121-16514285:-	fuzzy F1	v49 / HGNC (RNU1-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1A3	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-1)	database_stated	yes	RNA, small nuclear
-RNU1A3	LOC:GRCh38:chr1:16514121-16514285:-	fuzzy F1	v49 / HGNC (RNU1-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1C1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-2)	database_stated	yes	RNA, small nuclear
-RNU1C1	LOC:GRCh38:chr1:16895979-16896143:+	fuzzy F1	v49 / HGNC (RNU1-2) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1C2	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-2)	database_stated	yes	RNA, small nuclear
-RNU1C2	LOC:GRCh38:chr1:16895979-16896143:+	fuzzy F1	v49 / HGNC (RNU1-2) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1D2	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-RNU1D2	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1E2	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-RNU1E2	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1F1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-RNU1F1	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1G1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-RNU1G1	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1G2	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-RNU1G2	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1G3	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-3)	database_stated	yes	RNA, small nuclear
-RNU1G3	LOC:GRCh38:chr1:16666784-16666948:-	fuzzy F1	v49 / HGNC (RNU1-3) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1G4	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-1)	database_stated	yes	RNA, small nuclear
-RNU1G4	LOC:GRCh38:chr1:16514121-16514285:-	fuzzy F1	v49 / HGNC (RNU1-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU1P1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNVU1-18)	database_stated	yes	RNA, small nuclear
-RNU1P1	LOC:GRCh38:chr1:143729406-143729570:-	fuzzy F1	v49 / HGNC (RNVU1-18) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU2-1	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNU2-1	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nuclear
 RNU2-1	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nuclear
 RNU2-1	LOC:GRCh38:chr17:43233789-43233977:-	exact	v49 / GENCODE / ENSG00000274585.2	database_stated	yes	RNA, small nuclear
-RNU3	ENT:f98e395e816372f4b5a814213381d2fa	fuzzy F1	hgnc / HGNC (SNORD3A)	database_stated	yes	RNA, small nucleolar
-RNU3	LOC:GRCh38:chr17:19188015-19188714:+	fuzzy F1	v49 / HGNC (SNORD3A) -> GENCODE	database_stated	yes	RNA, small nucleolar
-RNU4ATAC	ENT:3508eccc0ac006a5f21139271f0543b4	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNU4ATAC	ENT:3508eccc0ac006a5f21139271f0543b4	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nuclear
 RNU4ATAC	ENT:3508eccc0ac006a5f21139271f0543b4	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nuclear
 RNU4ATAC	LOC:GRCh38:chr2:121530879-121531009:+	exact	v49 / GENCODE / ENSG00000264229.2	database_stated	yes	RNA, small nuclear
-RNU4ATAC1	ENT:3508eccc0ac006a5f21139271f0543b4	fuzzy F1	hgnc / HGNC (RNU4ATAC)	database_stated	yes	RNA, small nuclear
-RNU4ATAC1	LOC:GRCh38:chr2:121530879-121531009:+	fuzzy F1	v49 / HGNC (RNU4ATAC) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU6-1	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNU6-1	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nuclear
 RNU6-1	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nuclear
 RNU6-1	ENT:e2895f7a854c20733902bf1987e69062	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nuclear
 RNU6-1	LOC:GRCh38:chr15:67839938-67840045:-	exact	v49 / GENCODE / ENSG00000206625.1	database_stated	yes	RNA, small nuclear
-RNU6-2	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNU6-2	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nuclear
-RNU6-2	LOC:GRCh38:chr19:1021521-1021628:+	exact	v49 / GENCODE / ENSG00000207357.1	database_stated	yes	RNA, small nuclear
-RNU6-9	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNU6-9	ENT:9915c1b52217f2996324ab9e9a74f94d	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nuclear
-RNU6-9	LOC:GRCh38:chr19:893483-893590:+	exact	v49 / GENCODE / ENSG00000207507.1	database_stated	yes	RNA, small nuclear
-RNU6A	ENT:9915c1b52217f2996324ab9e9a74f94d	fuzzy F1	hgnc / HGNC (RNU6-1)	database_stated	yes	RNA, small nuclear
-RNU6A	LOC:GRCh38:chr15:67839938-67840045:-	fuzzy F1	v49 / HGNC (RNU6-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNU6B	ENT:9915c1b52217f2996324ab9e9a74f94d	fuzzy F1	hgnc / HGNC (RNU6-2)	database_stated	yes	RNA, small nuclear
-RNU6B	LOC:GRCh38:chr19:1021521-1021628:+	fuzzy F1	v49 / HGNC (RNU6-2) -> GENCODE	database_stated	yes	RNA, small nuclear
-RNVU1-18	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNVU1-18	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nuclear
-RNVU1-18	LOC:GRCh38:chr1:143729406-143729570:-	exact	v49 / GENCODE / ENSG00000206737.1	database_stated	yes	RNA, small nuclear
-RNVU1-29	ENT:8299ad398446f4b10c7b61ccc304b6b9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nuclear
-RNVU1-29	LOC:GRCh38:chr1:146376806-146376970:+	exact	v49 / GENCODE / ENSG00000273768.1	database_stated	yes	RNA, small nuclear
-Rnu1a1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-1)	database_stated	yes	RNA, small nuclear
-Rnu1a1	LOC:GRCh38:chr1:16514121-16514285:-	fuzzy F1	v49 / HGNC (RNU1-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-SNORA2C	ENT:9bd3e84e09634403b9eec9f130fd0d03	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nucleolar
-SNORA2C	ENT:9bd3e84e09634403b9eec9f130fd0d03	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nucleolar
-SNORA2C	LOC:GRCh38:chr12:48654381-48654518:-	exact	v49 / GENCODE / ENSG00000221491.2	database_stated	yes	RNA, small nucleolar
-SNORA34	ENT:9bd3e84e09634403b9eec9f130fd0d03	fuzzy F1	hgnc / HGNC (SNORA2C)	database_stated	yes	RNA, small nucleolar
-SNORA34	LOC:GRCh38:chr12:48654381-48654518:-	fuzzy F1	v49 / HGNC (SNORA2C) -> GENCODE	database_stated	yes	RNA, small nucleolar
 SNORA73A	ENT:540cc15ecc755d892f2bad3d10388338	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
-SNORA73A	ENT:b7fa4891b427e54f7ea479b98693a49c	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nucleolar
-SNORA73A	ENT:b7fa4891b427e54f7ea479b98693a49c	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nucleolar
 SNORA73A	ENT:b7fa4891b427e54f7ea479b98693a49c	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
 SNORA73A	LOC:GRCh38:chr1:28507365-28507571:+	exact	v49 / GENCODE / ENSG00000274266.1	database_stated	yes	RNA, small nucleolar
 SNORD118	ENT:51ad7bb461cc804202c84884418bb4d9	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
 SNORD118	ENT:e0b4e0c330b1deb34b6ac9a7b314d393	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
-SNORD118	ENT:e8c0486009ac77e699b5c347b75c8d80	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nucleolar
-SNORD118	ENT:e8c0486009ac77e699b5c347b75c8d80	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nucleolar
 SNORD118	ENT:e8c0486009ac77e699b5c347b75c8d80	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
 SNORD118	LOC:GRCh38:chr17:8173451-8173588:-	exact	v49 / GENCODE / ENSG00000200463.2	database_stated	yes	RNA, small nucleolar
 SNORD3A	ENT:157bc2a6fd815ea6e63a873bd648662e	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
-SNORD3A	ENT:f98e395e816372f4b5a814213381d2fa	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, small nucleolar
-SNORD3A	ENT:f98e395e816372f4b5a814213381d2fa	exact	r27 / RNAcentral REFSEQ	database_stated	yes	RNA, small nucleolar
 SNORD3A	ENT:f98e395e816372f4b5a814213381d2fa	exact	r28 / RNAcentral r28 / HGNC	database_stated	yes	RNA, small nucleolar
 SNORD3A	LOC:GRCh38:chr17:19188015-19188714:+	exact	v49 / GENCODE / ENSG00000263934.5	database_stated	yes	RNA, small nucleolar
-TRA-AGC1-1	ENT:e4498bf247c540da2e30c9bdd8e0bc5f	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRE-TTC1-1	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRE-TTC1-1	ENT:e002a7cb5dc192e66c7ad406aea15f72	fuzzy F1	hgnc / HGNC (TRE-TTC1-2)	database_stated	yes	RNA, transfer
-TRE-TTC1-2	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRE-TTC1-2	ENT:e002a7cb5dc192e66c7ad406aea15f72	fuzzy F1	hgnc / HGNC (TRE-TTC1-1)	database_stated	yes	RNA, transfer
-TRE-TTC2-1	ENT:1ad53db5d790819d20741b020e34c05d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRE-TTC2-2	ENT:1ad53db5d790819d20741b020e34c05d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-CCC1-1	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-CCC1-2	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC1-1	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC1-2	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC1-3	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC1-4	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC1-5	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC2-1	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC2-2	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC2-2	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-4)	database_stated	yes	RNA, transfer
-TRG-GCC2-3	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC2-3	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-5)	database_stated	yes	RNA, transfer
-TRG-GCC2-4	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC2-4	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-6)	database_stated	yes	RNA, transfer
-TRG-GCC2-5	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC2-5	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-2)	database_stated	yes	RNA, transfer
-TRG-GCC2-6	ENT:35de9bd9f215cfed529286e2b3697394	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC2-6	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-3)	database_stated	yes	RNA, transfer
-TRG-GCC3-1	ENT:cccc9a70ba5c1e161a8973a60371d855	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG-GCC5-1	ENT:30449037d673bc210d942d31a124c260	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRG2	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-6)	database_stated	yes	RNA, transfer
-TRG5	ENT:cccc9a70ba5c1e161a8973a60371d855	fuzzy F1	hgnc / HGNC (TRG-GCC3-1)	database_stated	yes	RNA, transfer
-TRGL1	ENT:cccc9a70ba5c1e161a8973a60371d855	fuzzy F1	hgnc / HGNC (TRG-GCC3-1)	database_stated	yes	RNA, transfer
-TRK-TTT2-1	ENT:7f281fb4f2a773c019354c9c54714957	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRK-TTT4-1	ENT:cda9fd2611ce43f1639b02ad8b83c089	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRK-TTT7-1	ENT:82916a094fb5799c8aeeea6ba46d7709	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRL-TAA1-1	ENT:700b5b0f1a068d92e621d12af8076a78	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRNAA34	ENT:e4498bf247c540da2e30c9bdd8e0bc5f	fuzzy F1	hgnc / HGNC (TRA-AGC1-1)	database_stated	yes	RNA, transfer
-TRNAE11	ENT:1ad53db5d790819d20741b020e34c05d	fuzzy F1	hgnc / HGNC (TRE-TTC2-2)	database_stated	yes	RNA, transfer
-TRNAE20	ENT:e002a7cb5dc192e66c7ad406aea15f72	fuzzy F1	hgnc / HGNC (TRE-TTC1-2)	database_stated	yes	RNA, transfer
-TRNAE26	ENT:e002a7cb5dc192e66c7ad406aea15f72	fuzzy F1	hgnc / HGNC (TRE-TTC1-1)	database_stated	yes	RNA, transfer
-TRNAE7	ENT:1ad53db5d790819d20741b020e34c05d	fuzzy F1	hgnc / HGNC (TRE-TTC2-1)	database_stated	yes	RNA, transfer
-TRNAG15	ENT:e5a200b66791d0ab55b6d672e0f61476	fuzzy F1	hgnc / HGNC (TRG-GCC1-4)	database_stated	yes	RNA, transfer
-TRNAG16	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-5)	database_stated	yes	RNA, transfer
-TRNAG19	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-2)	database_stated	yes	RNA, transfer
-TRNAG2	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-6)	database_stated	yes	RNA, transfer
-TRNAG20	ENT:30449037d673bc210d942d31a124c260	fuzzy F1	hgnc / HGNC (TRG-GCC5-1)	database_stated	yes	RNA, transfer
-TRNAG21	ENT:e5a200b66791d0ab55b6d672e0f61476	fuzzy F1	hgnc / HGNC (TRG-GCC1-3)	database_stated	yes	RNA, transfer
-TRNAG23	ENT:e5a200b66791d0ab55b6d672e0f61476	fuzzy F1	hgnc / HGNC (TRG-GCC1-2)	database_stated	yes	RNA, transfer
-TRNAG27	ENT:e5a200b66791d0ab55b6d672e0f61476	fuzzy F1	hgnc / HGNC (TRG-GCC1-5)	database_stated	yes	RNA, transfer
-TRNAG28	ENT:41fef2f76d98f0c30bc30d39ef991d48	fuzzy F1	hgnc / HGNC (TRG-CCC1-2)	database_stated	yes	RNA, transfer
-TRNAG29	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-3)	database_stated	yes	RNA, transfer
-TRNAG30	ENT:e5a200b66791d0ab55b6d672e0f61476	fuzzy F1	hgnc / HGNC (TRG-GCC1-1)	database_stated	yes	RNA, transfer
-TRNAG31	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-1)	database_stated	yes	RNA, transfer
-TRNAG37	ENT:41fef2f76d98f0c30bc30d39ef991d48	fuzzy F1	hgnc / HGNC (TRG-CCC1-1)	database_stated	yes	RNA, transfer
-TRNAG5	ENT:cccc9a70ba5c1e161a8973a60371d855	fuzzy F1	hgnc / HGNC (TRG-GCC3-1)	database_stated	yes	RNA, transfer
-TRNAG6	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-4)	database_stated	yes	RNA, transfer
-TRNAK27	ENT:7f281fb4f2a773c019354c9c54714957	fuzzy F1	hgnc / HGNC (TRK-TTT2-1)	database_stated	yes	RNA, transfer
-TRNAK29	ENT:82916a094fb5799c8aeeea6ba46d7709	fuzzy F1	hgnc / HGNC (TRK-TTT7-1)	database_stated	yes	RNA, transfer
-TRNAK8	ENT:cda9fd2611ce43f1639b02ad8b83c089	fuzzy F1	hgnc / HGNC (TRK-TTT4-1)	database_stated	yes	RNA, transfer
-TRNAL29	ENT:700b5b0f1a068d92e621d12af8076a78	fuzzy F1	hgnc / HGNC (TRL-TAA1-1)	database_stated	yes	RNA, transfer
-TRNAV10	ENT:c17c36c618b44e3b9f092b0981012fe9	fuzzy F1	hgnc / HGNC (TRV-AAC2-1)	database_stated	yes	RNA, transfer
-TRNAW2	ENT:9babd369a04344a41fddc0750bbdd300	fuzzy F1	hgnc / HGNC (TRW-CCA3-2)	database_stated	yes	RNA, transfer
-TRNAW3	ENT:9babd369a04344a41fddc0750bbdd300	fuzzy F1	hgnc / HGNC (TRW-CCA3-3)	database_stated	yes	RNA, transfer
-TRNAW4	ENT:426c454e7a73e4eabaed30b3ff40ceaa	fuzzy F1	hgnc / HGNC (TRW-CCA1-1)	database_stated	yes	RNA, transfer
-TRNAW5	ENT:d4ccefe6933f7cfa438525f011c5893d	fuzzy F1	hgnc / HGNC (TRW-CCA4-1)	database_stated	yes	RNA, transfer
-TRNAW9	ENT:9babd369a04344a41fddc0750bbdd300	fuzzy F1	hgnc / HGNC (TRW-CCA3-1)	database_stated	yes	RNA, transfer
-TRNS1	ENT:8d1ab517c33e8d68d4e03149eb143f92	fuzzy F1	hgnc / HGNC (MT-TS1)	database_stated	yes	RNA, transfer
-TRNS1	LOC:GRCh38:chrM:7445-7514:-	fuzzy F1	v49 / HGNC (MT-TS1) -> GENCODE	database_stated	yes	RNA, transfer
-TRV-AAC2-1	ENT:c17c36c618b44e3b9f092b0981012fe9	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRW-CCA1-1	ENT:426c454e7a73e4eabaed30b3ff40ceaa	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRW-CCA3-1	ENT:9babd369a04344a41fddc0750bbdd300	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRW-CCA3-1	ENT:9babd369a04344a41fddc0750bbdd300	fuzzy F1	hgnc / HGNC (TRW-CCA3-3)	database_stated	yes	RNA, transfer
-TRW-CCA3-2	ENT:9babd369a04344a41fddc0750bbdd300	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRW-CCA3-2	ENT:9babd369a04344a41fddc0750bbdd300	fuzzy F1	hgnc / HGNC (TRW-CCA3-1)	database_stated	yes	RNA, transfer
-TRW-CCA3-3	ENT:9babd369a04344a41fddc0750bbdd300	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-TRW-CCA3-3	ENT:9babd369a04344a41fddc0750bbdd300	fuzzy F1	hgnc / HGNC (TRW-CCA3-2)	database_stated	yes	RNA, transfer
-TRW-CCA4-1	ENT:d4ccefe6933f7cfa438525f011c5893d	exact	r27 / RNAcentral HGNC	database_stated	yes	RNA, transfer
-U1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-1)	database_stated	yes	RNA, small nuclear
-U1	LOC:GRCh38:chr1:16514121-16514285:-	fuzzy F1	v49 / HGNC (RNU1-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-U1.15	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNVU1-18)	database_stated	yes	RNA, small nuclear
-U1.15	LOC:GRCh38:chr1:143729406-143729570:-	fuzzy F1	v49 / HGNC (RNVU1-18) -> GENCODE	database_stated	yes	RNA, small nuclear
-U17A	ENT:b7fa4891b427e54f7ea479b98693a49c	fuzzy F1	hgnc / HGNC (SNORA73A)	database_stated	yes	RNA, small nucleolar
-U17A	LOC:GRCh38:chr1:28507365-28507571:+	fuzzy F1	v49 / HGNC (SNORA73A) -> GENCODE	database_stated	yes	RNA, small nucleolar
-U1A1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-1)	database_stated	yes	RNA, small nuclear
-U1A1	LOC:GRCh38:chr1:16514121-16514285:-	fuzzy F1	v49 / HGNC (RNU1-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-U1B2	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-U1B2	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-U1C1	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-2)	database_stated	yes	RNA, small nuclear
-U1C1	LOC:GRCh38:chr1:16895979-16896143:+	fuzzy F1	v49 / HGNC (RNU1-2) -> GENCODE	database_stated	yes	RNA, small nuclear
-U1C21	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-2)	database_stated	yes	RNA, small nuclear
-U1C21	LOC:GRCh38:chr1:16895979-16896143:+	fuzzy F1	v49 / HGNC (RNU1-2) -> GENCODE	database_stated	yes	RNA, small nuclear
-U1D2	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-U1D2	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-U1E2	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-U1E2	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-U1F	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNU1-4)	database_stated	yes	RNA, small nuclear
-U1F	LOC:GRCh38:chr1:16740515-16740679:+	fuzzy F1	v49 / HGNC (RNU1-4) -> GENCODE	database_stated	yes	RNA, small nuclear
-U1P101	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNVU1-18)	database_stated	yes	RNA, small nuclear
-U1P101	LOC:GRCh38:chr1:143729406-143729570:-	fuzzy F1	v49 / HGNC (RNVU1-18) -> GENCODE	database_stated	yes	RNA, small nuclear
-U1P15	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNVU1-18)	database_stated	yes	RNA, small nuclear
-U1P15	LOC:GRCh38:chr1:143729406-143729570:-	fuzzy F1	v49 / HGNC (RNVU1-18) -> GENCODE	database_stated	yes	RNA, small nuclear
-U2	ENT:d4e5039c798fb7c28fb8e846b9fabdf5	fuzzy F1	hgnc / HGNC (RNU2-1)	database_stated	yes	RNA, small nuclear
-U2	LOC:GRCh38:chr17:43233789-43233977:-	fuzzy F1	v49 / HGNC (RNU2-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-U3	ENT:f98e395e816372f4b5a814213381d2fa	fuzzy F1	hgnc / HGNC (SNORD3A)	database_stated	yes	RNA, small nucleolar
-U3	LOC:GRCh38:chr17:19188015-19188714:+	fuzzy F1	v49 / HGNC (SNORD3A) -> GENCODE	database_stated	yes	RNA, small nucleolar
-U4atac	ENT:3508eccc0ac006a5f21139271f0543b4	fuzzy F1	hgnc / HGNC (RNU4ATAC)	database_stated	yes	RNA, small nuclear
-U4atac	LOC:GRCh38:chr2:121530879-121531009:+	fuzzy F1	v49 / HGNC (RNU4ATAC) -> GENCODE	database_stated	yes	RNA, small nuclear
-U6	ENT:9915c1b52217f2996324ab9e9a74f94d	fuzzy F1	hgnc / HGNC (RNU6-1)	database_stated	yes	RNA, small nuclear
-U6	LOC:GRCh38:chr15:67839938-67840045:-	fuzzy F1	v49 / HGNC (RNU6-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-U6-1	ENT:9915c1b52217f2996324ab9e9a74f94d	fuzzy F1	hgnc / HGNC (RNU6-1)	database_stated	yes	RNA, small nuclear
-U6-1	LOC:GRCh38:chr15:67839938-67840045:-	fuzzy F1	v49 / HGNC (RNU6-1) -> GENCODE	database_stated	yes	RNA, small nuclear
-U6-2	ENT:9915c1b52217f2996324ab9e9a74f94d	fuzzy F1	hgnc / HGNC (RNU6-2)	database_stated	yes	RNA, small nuclear
-U6-2	LOC:GRCh38:chr19:1021521-1021628:+	fuzzy F1	v49 / HGNC (RNU6-2) -> GENCODE	database_stated	yes	RNA, small nuclear
-U6-9	ENT:9915c1b52217f2996324ab9e9a74f94d	fuzzy F1	hgnc / HGNC (RNU6-9)	database_stated	yes	RNA, small nuclear
-U6-9	LOC:GRCh38:chr19:893483-893590:+	fuzzy F1	v49 / HGNC (RNU6-9) -> GENCODE	database_stated	yes	RNA, small nuclear
-U8	ENT:e8c0486009ac77e699b5c347b75c8d80	fuzzy F1	hgnc / HGNC (SNORD118)	database_stated	yes	RNA, small nucleolar
-U8	LOC:GRCh38:chr17:8173451-8173588:-	fuzzy F1	v49 / HGNC (SNORD118) -> GENCODE	database_stated	yes	RNA, small nucleolar
 URS0000002D9E	ENT:0382bc04ef738fec1731b83f83877e86	exact	r28 / RNAcentral	database_stated	yes	
 URS0000002D9E_9606	ENT:0382bc04ef738fec1731b83f83877e86	exact	r28 / RNAcentral	database_stated	yes	
 URS0000031E12_9606	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
@@ -637,7 +164,6 @@ URS000009AC8B_9606	ENT:cccc9a70ba5c1e161a8973a60371d855	exact	pilot_v1 / RNAcent
 URS00000AF93C	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral	database_stated	yes	
 URS00000AF93C_9606	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	pilot_v1 / RNAcentral r28 miRBase mapping	database_stated	yes	
 URS00000AF93C_9606	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral	database_stated	yes	
-URS00000AF93C_9606/1-72	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral RFAM	database_stated	yes	
 URS00000DE3E2	ENT:b7fa4891b427e54f7ea479b98693a49c	exact	r28 / RNAcentral	database_stated	yes	
 URS00000DE3E2_9606	ENT:b7fa4891b427e54f7ea479b98693a49c	exact	r28 / RNAcentral	database_stated	yes	
 URS000013B42D_9606	ENT:35de9bd9f215cfed529286e2b3697394	exact	pilot_v1 / RNAcentral r28 GtRNAdb mapping	database_stated	yes	
@@ -771,62 +297,27 @@ chr6.trna183	LOC:GRCh38:chr6:26319101-26319173:-	exact	pilot_v1 / GtRNAdb hg38 F
 chr6.trna73	LOC:GRCh38:chr6:28747743-28747816:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 chr6.trna87	LOC:GRCh38:chr6:144216546-144216629:+	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 hsa-let-7a-1	ENT:901fd71c8004395945bb76810f14cd16	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-let-7a-1	ENT:901fd71c8004395945bb76810f14cd16	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
-hsa-let-7a-1	ENT:901fd71c8004395945bb76810f14cd16	fuzzy F1	hgnc / HGNC (MIRLET7A1)	database_stated	yes	RNA, micro
-hsa-let-7a-1	ENT:db572b223186b5235717611349648129	fuzzy F1	hgnc / HGNC (MIRLET7A1)	database_stated	yes	RNA, micro
-hsa-let-7a-1	LOC:GRCh38:chr9:94175956-94176036:+	fuzzy F1	v49 / HGNC (MIRLET7A1) -> GENCODE	database_stated	yes	RNA, micro
 hsa-let-7a-2	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-let-7a-2	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
-hsa-let-7a-2	ENT:d53ad06e5aaf5f5bb7d5b459053462ad	fuzzy F1	hgnc / HGNC (MIRLET7A2)	database_stated	yes	RNA, micro
-hsa-let-7a-2	ENT:db572b223186b5235717611349648129	fuzzy F1	hgnc / HGNC (MIRLET7A2)	database_stated	yes	RNA, micro
-hsa-let-7a-2	LOC:GRCh38:chr11:122146521-122146593:-	fuzzy F1	v49 / HGNC (MIRLET7A2) -> GENCODE	database_stated	yes	RNA, micro
 hsa-let-7a-3	ENT:417a26476391105090834971886bccc0	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-let-7a-3	ENT:417a26476391105090834971886bccc0	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
-hsa-let-7a-3	ENT:417a26476391105090834971886bccc0	fuzzy F1	hgnc / HGNC (MIRLET7A3)	database_stated	yes	RNA, micro
-hsa-let-7a-3	ENT:db572b223186b5235717611349648129	fuzzy F1	hgnc / HGNC (MIRLET7A3)	database_stated	yes	RNA, micro
-hsa-let-7a-3	LOC:GRCh38:chr22:46112748-46112822:+	fuzzy F1	v49 / HGNC (MIRLET7A3) -> GENCODE	database_stated	yes	RNA, micro
 hsa-let-7a-5p	ENT:db572b223186b5235717611349648129	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-let-7a-5p	ENT:db572b223186b5235717611349648129	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 hsa-let-7a-5p	ENT:db572b223186b5235717611349648129	exact	r28 / RNAcentral r28	database_stated	yes	
 hsa-let-7c	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-let-7c	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
-hsa-let-7c	ENT:2d588f0ab0d0b99c344a5dfea2b361d6	fuzzy F1	hgnc / HGNC (MIRLET7C)	database_stated	yes	RNA, micro
-hsa-let-7c	ENT:f27d4ca52d46729decf5dc01a45a11d5	fuzzy F1	hgnc / HGNC (MIRLET7C)	database_stated	yes	RNA, micro
-hsa-let-7c	LOC:GRCh38:chr21:16539827-16539911:+	fuzzy F1	v49 / HGNC (MIRLET7C) -> GENCODE	database_stated	yes	RNA, micro
 hsa-let-7c-5p	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-let-7c-5p	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 hsa-let-7c-5p	ENT:f27d4ca52d46729decf5dc01a45a11d5	exact	r28 / RNAcentral r28	database_stated	yes	
 hsa-miR-1274a	ENT:c6910069653dd668f93cef53fe895d69	fuzzy F3; F4	pilot_v1 / selected_ids.tsv sequence evidence	calculated_by_exact_sequence_match	yes	
 hsa-miR-1291	ENT:4807633457dd564579a0d5766e8376ce	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-miR-1291	ENT:4807633457dd564579a0d5766e8376ce	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 hsa-miR-1291	ENT:4807633457dd564579a0d5766e8376ce	exact	r28 / RNAcentral r28	database_stated	yes	
 hsa-miR-21-3p	ENT:b28e649898792e91e7fced22caec8052	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-miR-21-3p	ENT:b28e649898792e91e7fced22caec8052	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 hsa-miR-21-3p	ENT:b28e649898792e91e7fced22caec8052	exact	r28 / RNAcentral r28	database_stated	yes	
 hsa-miR-21-5p	ENT:d756582054416f2ee642c29499f47263	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-miR-21-5p	ENT:d756582054416f2ee642c29499f47263	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 hsa-miR-21-5p	ENT:d756582054416f2ee642c29499f47263	exact	r28 / RNAcentral r28	database_stated	yes	
 hsa-miR-4286	ENT:50ff8186605351ff267b58b9335dabd3	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
 hsa-miR-4286	ENT:50ff8186605351ff267b58b9335dabd3	fuzzy F4	pilot_v1 / selected_ids.tsv sequence evidence	calculated_by_exact_sequence_match	yes	
-hsa-miR-4286	ENT:50ff8186605351ff267b58b9335dabd3	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
 hsa-miR-4286	ENT:50ff8186605351ff267b58b9335dabd3	exact	r28 / RNAcentral r28	database_stated	yes	
 hsa-mir-1291	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-mir-1291	ENT:156b22e4f4c73343b5f030ea3cc61a9b	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
-hsa-mir-1291	ENT:156b22e4f4c73343b5f030ea3cc61a9b	fuzzy F1	hgnc / HGNC (MIR1291)	database_stated	yes	RNA, micro
-hsa-mir-1291	ENT:4807633457dd564579a0d5766e8376ce	fuzzy F1	hgnc / HGNC (MIR1291)	database_stated	yes	RNA, micro
-hsa-mir-1291	LOC:GRCh38:chr12:48654443-48654530:-	fuzzy F1	v49 / HGNC (MIR1291) -> GENCODE	database_stated	yes	RNA, micro
-hsa-mir-21	ENT:b28e649898792e91e7fced22caec8052	fuzzy F1	hgnc / HGNC (MIR21)	database_stated	yes	RNA, micro
 hsa-mir-21	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-mir-21	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
-hsa-mir-21	ENT:d028b647b1fa787b0c3360c9ef01054a	fuzzy F1	hgnc / HGNC (MIR21)	database_stated	yes	RNA, micro
 hsa-mir-21	ENT:d028b647b1fa787b0c3360c9ef01054a	exact	r28 / RNAcentral r28	database_stated	yes	
-hsa-mir-21	ENT:d756582054416f2ee642c29499f47263	fuzzy F1	hgnc / HGNC (MIR21)	database_stated	yes	RNA, micro
-hsa-mir-21	LOC:GRCh38:chr17:59841265-59841337:+	fuzzy F1	v49 / HGNC (MIR21) -> GENCODE	database_stated	yes	RNA, micro
-hsa-mir-4286	ENT:50ff8186605351ff267b58b9335dabd3	fuzzy F1	hgnc / HGNC (MIR4286)	database_stated	yes	RNA, micro
 hsa-mir-4286	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	pilot_v1 / miRBase v22 FASTA	database_stated	yes	
-hsa-mir-4286	ENT:c3025b87ec13d1b092684faaf157f7d1	exact	r28 / RNAcentral MIRBASE	database_stated	yes	
-hsa-mir-4286	ENT:c3025b87ec13d1b092684faaf157f7d1	fuzzy F1	hgnc / HGNC (MIR4286)	database_stated	yes	RNA, micro
-hsa-mir-4286	LOC:GRCh38:chr8:10666977-10667070:+	fuzzy F1	v49 / HGNC (MIR4286) -> GENCODE	database_stated	yes	RNA, micro
 piR-35545	ENT:7040fbcbf2733515a7c2b96496a4b4a4	exact	r28 / RNAcentral r28	database_stated	yes	
 piR-35953	ENT:b1f4da14dcee1f3bf58d346f4d3f5765	exact	r28 / RNAcentral r28	database_stated	yes	
 piR-36743	ENT:0382bc04ef738fec1731b83f83877e86	exact	pilot_v1 / selected_ids.tsv	unverified	yes	
@@ -836,24 +327,7 @@ piR-651	ENT:e7b2e1c78d7a08c1d883ad111b0f049c	fuzzy F6	r28 / RNAcentral r28	datab
 piR-823	ENT:0d6beafbf03914a7ad10b0a0a1f7b1a1	fuzzy F6	r28 / RNAcentral r28	database_stated	yes	
 piR-823	ENT:41ca4ab57e3a53fa64cbbae26a030dae	fuzzy F6	r28 / RNAcentral r28	database_stated	yes	
 piR-823	ENT:d895f16c4ce009e8e2fdd81ddf64ee9f	fuzzy F6	r28 / RNAcentral r28	database_stated	yes	
-piR-hsa-1077	ENT:5ce1303379578a18572c53972ff3a7df	exact	r28 / RNAcentral PIRBASE	database_stated	yes	
-piR-hsa-1282	ENT:0d6beafbf03914a7ad10b0a0a1f7b1a1	exact	r28 / RNAcentral PIRBASE	database_stated	yes	
-piR-hsa-27725	ENT:7040fbcbf2733515a7c2b96496a4b4a4	exact	r28 / RNAcentral PIRBASE	database_stated	yes	
-piR-hsa-28117	ENT:b1f4da14dcee1f3bf58d346f4d3f5765	exact	r28 / RNAcentral PIRBASE	database_stated	yes	
 piR-hsa-28877	ENT:0382bc04ef738fec1731b83f83877e86	exact	pilot_v1 / RNAcentral r28 piRBase mapping URS0000002D9E_9606 -> piR-hsa-28877 -> piRNA	database_stated	yes	
-piR-hsa-28877	ENT:0382bc04ef738fec1731b83f83877e86	exact	r28 / RNAcentral PIRBASE	database_stated	yes	
-piR-hsa-651	ENT:bab0a18d251232411daa9bbfbd7f7640	exact	r28 / RNAcentral PIRBASE	database_stated	yes	
-piR-hsa-819	ENT:e7b2e1c78d7a08c1d883ad111b0f049c	exact	r28 / RNAcentral PIRBASE	database_stated	yes	
-piR-hsa-823	ENT:41ca4ab57e3a53fa64cbbae26a030dae	exact	r28 / RNAcentral PIRBASE	database_stated	yes	
-piR-hsa-976	ENT:d895f16c4ce009e8e2fdd81ddf64ee9f	exact	r28 / RNAcentral PIRBASE	database_stated	yes	
-snoDB0069	ENT:540cc15ecc755d892f2bad3d10388338	exact	r27 / RNAcentral SNODB	database_stated	yes	
-snoDB0341	ENT:f9fa9faa948306b3d09014ef5b034e37	exact	r27 / RNAcentral SNODB	database_stated	yes	
-snoDB0539	ENT:9bd3e84e09634403b9eec9f130fd0d03	exact	r27 / RNAcentral SNODB	database_stated	yes	
-snoDB0560	ENT:35c6f164d802a39726e1b4542df51d42	exact	r27 / RNAcentral SNODB	database_stated	yes	
-snoDB0667	ENT:acfbe17d44f13822b0dfedcb48e588bc	exact	r27 / RNAcentral SNODB	database_stated	yes	
-snoDB0767	ENT:acfbe17d44f13822b0dfedcb48e588bc	exact	r27 / RNAcentral SNODB	database_stated	yes	
-snoDB0839	ENT:51ad7bb461cc804202c84884418bb4d9	exact	r27 / RNAcentral SNODB	database_stated	yes	
-snoDB0846	ENT:157bc2a6fd815ea6e63a873bd648662e	exact	r27 / RNAcentral SNODB	database_stated	yes	
 tDR-59:76-Ala-AGC-1	ENT:584cc8c8ab04cff8036f4740865611b4	exact	pilot_v1 / selected_ids.tsv	unverified	yes	
 tRF-16-P4R8YPE	ENT:f2f8cf3198cc7adad0bbcaddd010b138	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
 tRF-16-PNR8YPE	ENT:e5c9e5890b5563ddd98fe3ddd3491ef5	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
@@ -984,128 +458,36 @@ tRF-47-PNR8YP9LON4VN1EH6KJ	ENT:1b1c76641163f35fca4957b46149f852	exact	pilot_v1 /
 tRF-48-PNR8YP9LON4VN1EH6KDJ	ENT:bb50f65f6f0f10cd193f4d79b768264e	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
 tRF-49-PNR8YP9LON4VN1EH6K1K	ENT:df99edfb4a60a14f5db07babaa8dd664	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
 tRF-50-PNR8YP9LON4VN1EH6KK8	ENT:535cd19bff9083c3be4484611565c5c8	exact	pilot_v1 / MINTbase export trf_source.tsv	database_stated	yes	
-tRNA-Ala-AGC-1-1	ENT:e4498bf247c540da2e30c9bdd8e0bc5f	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Ala-AGC-1-1	ENT:e4498bf247c540da2e30c9bdd8e0bc5f	fuzzy F1	hgnc / HGNC (TRA-AGC1-1)	database_stated	yes	RNA, transfer
-tRNA-Ala-AGC-1-1	ENT:e4498bf247c540da2e30c9bdd8e0bc5f	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Ala-AGC-1-1	LOC:GRCh38:chr6:28795963-28796035:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Glu-TTC-1-1	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Glu-TTC-1-1	ENT:e002a7cb5dc192e66c7ad406aea15f72	fuzzy F1	hgnc / HGNC (TRE-TTC1-1)	database_stated	yes	RNA, transfer
-tRNA-Glu-TTC-1-1	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Glu-TTC-1-1	LOC:GRCh38:chr2:130337127-130337199:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Glu-TTC-1-2	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Glu-TTC-1-2	ENT:e002a7cb5dc192e66c7ad406aea15f72	fuzzy F1	hgnc / HGNC (TRE-TTC1-2)	database_stated	yes	RNA, transfer
-tRNA-Glu-TTC-1-2	ENT:e002a7cb5dc192e66c7ad406aea15f72	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Glu-TTC-1-2	LOC:GRCh38:chr13:41060737-41060809:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Glu-TTC-2-1	ENT:1ad53db5d790819d20741b020e34c05d	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Glu-TTC-2-1	ENT:1ad53db5d790819d20741b020e34c05d	fuzzy F1	hgnc / HGNC (TRE-TTC2-1)	database_stated	yes	RNA, transfer
-tRNA-Glu-TTC-2-1	ENT:1ad53db5d790819d20741b020e34c05d	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Glu-TTC-2-1	LOC:GRCh38:chr13:44917926-44917998:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Glu-TTC-2-2	ENT:1ad53db5d790819d20741b020e34c05d	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Glu-TTC-2-2	ENT:1ad53db5d790819d20741b020e34c05d	fuzzy F1	hgnc / HGNC (TRE-TTC2-2)	database_stated	yes	RNA, transfer
-tRNA-Glu-TTC-2-2	ENT:1ad53db5d790819d20741b020e34c05d	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Glu-TTC-2-2	LOC:GRCh38:chr15:26082233-26082305:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-CCC-1-1	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-CCC-1-1	ENT:41fef2f76d98f0c30bc30d39ef991d48	fuzzy F1	hgnc / HGNC (TRG-CCC1-1)	database_stated	yes	RNA, transfer
-tRNA-Gly-CCC-1-1	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-CCC-1-1	LOC:GRCh38:chr1:16545938-16546009:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-CCC-1-2	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-CCC-1-2	ENT:41fef2f76d98f0c30bc30d39ef991d48	fuzzy F1	hgnc / HGNC (TRG-CCC1-2)	database_stated	yes	RNA, transfer
-tRNA-Gly-CCC-1-2	ENT:41fef2f76d98f0c30bc30d39ef991d48	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-CCC-1-2	LOC:GRCh38:chr1:16861920-16861991:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-1-1	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-1-1	ENT:e5a200b66791d0ab55b6d672e0f61476	fuzzy F1	hgnc / HGNC (TRG-GCC1-1)	database_stated	yes	RNA, transfer
 tRNA-Gly-GCC-1-1	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral r28	database_stated	yes	
-tRNA-Gly-GCC-1-1	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-1-1	LOC:GRCh38:chr1:161443303-161443374:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-1-2	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-1-2	ENT:e5a200b66791d0ab55b6d672e0f61476	fuzzy F1	hgnc / HGNC (TRG-GCC1-2)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-1-2	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-1-2	LOC:GRCh38:chr1:161450676-161450747:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-1-3	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-1-3	ENT:e5a200b66791d0ab55b6d672e0f61476	fuzzy F1	hgnc / HGNC (TRG-GCC1-3)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-1-3	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-1-3	LOC:GRCh38:chr1:161458107-161458178:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-1-4	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-1-4	ENT:e5a200b66791d0ab55b6d672e0f61476	fuzzy F1	hgnc / HGNC (TRG-GCC1-4)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-1-4	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-1-4	LOC:GRCh38:chr1:161465467-161465538:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-1-5	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-1-5	ENT:e5a200b66791d0ab55b6d672e0f61476	fuzzy F1	hgnc / HGNC (TRG-GCC1-5)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-1-5	ENT:e5a200b66791d0ab55b6d672e0f61476	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-1-5	LOC:GRCh38:chr21:17454788-17454859:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-2-1	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-2-1	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-1)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-2-1	ENT:35de9bd9f215cfed529286e2b3697394	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-2-1	LOC:GRCh38:chr1:161523846-161523917:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-2-2	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-2-2	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-2)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-2-2	ENT:35de9bd9f215cfed529286e2b3697394	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-2-2	LOC:GRCh38:chr2:156401146-156401217:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-2-3	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-2-3	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-3)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-2-3	ENT:35de9bd9f215cfed529286e2b3697394	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-2-3	LOC:GRCh38:chr6:27902907-27902978:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-2-4	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-2-4	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-4)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-2-4	ENT:35de9bd9f215cfed529286e2b3697394	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-2-4	LOC:GRCh38:chr16:70779038-70779109:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-2-5	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-2-5	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-5)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-2-5	ENT:35de9bd9f215cfed529286e2b3697394	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-2-5	LOC:GRCh38:chr16:70789506-70789577:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-2-6	ENT:35de9bd9f215cfed529286e2b3697394	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-2-6	ENT:35de9bd9f215cfed529286e2b3697394	fuzzy F1	hgnc / HGNC (TRG-GCC2-6)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-2-6	ENT:35de9bd9f215cfed529286e2b3697394	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-2-6	LOC:GRCh38:chr17:8125745-8125816:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-3-1	ENT:cccc9a70ba5c1e161a8973a60371d855	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-3-1	ENT:cccc9a70ba5c1e161a8973a60371d855	fuzzy F1	hgnc / HGNC (TRG-GCC3-1)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-3-1	ENT:cccc9a70ba5c1e161a8973a60371d855	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-3-1	LOC:GRCh38:chr16:70778210-70778281:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Gly-GCC-5-1	ENT:30449037d673bc210d942d31a124c260	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Gly-GCC-5-1	ENT:30449037d673bc210d942d31a124c260	fuzzy F1	hgnc / HGNC (TRG-GCC5-1)	database_stated	yes	RNA, transfer
-tRNA-Gly-GCC-5-1	ENT:30449037d673bc210d942d31a124c260	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Gly-GCC-5-1	LOC:GRCh38:chr16:70788693-70788764:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Leu-TAA-1-1	ENT:700b5b0f1a068d92e621d12af8076a78	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Leu-TAA-1-1	ENT:700b5b0f1a068d92e621d12af8076a78	fuzzy F1	hgnc / HGNC (TRL-TAA1-1)	database_stated	yes	RNA, transfer
-tRNA-Leu-TAA-1-1	ENT:700b5b0f1a068d92e621d12af8076a78	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Leu-TAA-1-1	LOC:GRCh38:chr6:144216546-144216629:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Lys-TTT-2-1	ENT:7f281fb4f2a773c019354c9c54714957	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Lys-TTT-2-1	ENT:7f281fb4f2a773c019354c9c54714957	fuzzy F1	hgnc / HGNC (TRK-TTT2-1)	database_stated	yes	RNA, transfer
-tRNA-Lys-TTT-2-1	ENT:7f281fb4f2a773c019354c9c54714957	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Lys-TTT-2-1	LOC:GRCh38:chr11:122559946-122560019:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Lys-TTT-4-1	ENT:cda9fd2611ce43f1639b02ad8b83c089	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Lys-TTT-4-1	ENT:cda9fd2611ce43f1639b02ad8b83c089	fuzzy F1	hgnc / HGNC (TRK-TTT4-1)	database_stated	yes	RNA, transfer
-tRNA-Lys-TTT-4-1	ENT:cda9fd2611ce43f1639b02ad8b83c089	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Lys-TTT-4-1	LOC:GRCh38:chr6:27591813-27591886:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Lys-TTT-7-1	ENT:82916a094fb5799c8aeeea6ba46d7709	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Lys-TTT-7-1	ENT:82916a094fb5799c8aeeea6ba46d7709	fuzzy F1	hgnc / HGNC (TRK-TTT7-1)	database_stated	yes	RNA, transfer
-tRNA-Lys-TTT-7-1	ENT:82916a094fb5799c8aeeea6ba46d7709	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Lys-TTT-7-1	LOC:GRCh38:chr6:28747743-28747816:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Trp-CCA-1-1	ENT:426c454e7a73e4eabaed30b3ff40ceaa	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Trp-CCA-1-1	ENT:426c454e7a73e4eabaed30b3ff40ceaa	fuzzy F1	hgnc / HGNC (TRW-CCA1-1)	database_stated	yes	RNA, transfer
-tRNA-Trp-CCA-1-1	ENT:426c454e7a73e4eabaed30b3ff40ceaa	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Trp-CCA-1-1	LOC:GRCh38:chr17:8220868-8220940:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Trp-CCA-3-1	ENT:9babd369a04344a41fddc0750bbdd300	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Trp-CCA-3-1	ENT:9babd369a04344a41fddc0750bbdd300	fuzzy F1	hgnc / HGNC (TRW-CCA3-1)	database_stated	yes	RNA, transfer
-tRNA-Trp-CCA-3-1	ENT:9babd369a04344a41fddc0750bbdd300	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Trp-CCA-3-1	LOC:GRCh38:chr6:26319101-26319173:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Trp-CCA-3-2	ENT:9babd369a04344a41fddc0750bbdd300	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Trp-CCA-3-2	ENT:9babd369a04344a41fddc0750bbdd300	fuzzy F1	hgnc / HGNC (TRW-CCA3-2)	database_stated	yes	RNA, transfer
-tRNA-Trp-CCA-3-2	ENT:9babd369a04344a41fddc0750bbdd300	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Trp-CCA-3-2	LOC:GRCh38:chr6:26331443-26331515:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Trp-CCA-3-3	ENT:9babd369a04344a41fddc0750bbdd300	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Trp-CCA-3-3	ENT:9babd369a04344a41fddc0750bbdd300	fuzzy F1	hgnc / HGNC (TRW-CCA3-3)	database_stated	yes	RNA, transfer
-tRNA-Trp-CCA-3-3	ENT:9babd369a04344a41fddc0750bbdd300	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Trp-CCA-3-3	LOC:GRCh38:chr17:8186357-8186429:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Trp-CCA-4-1	ENT:d4ccefe6933f7cfa438525f011c5893d	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Trp-CCA-4-1	ENT:d4ccefe6933f7cfa438525f011c5893d	fuzzy F1	hgnc / HGNC (TRW-CCA4-1)	database_stated	yes	RNA, transfer
-tRNA-Trp-CCA-4-1	ENT:d4ccefe6933f7cfa438525f011c5893d	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Trp-CCA-4-1	LOC:GRCh38:chr12:98504251-98504323:+	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
-tRNA-Val-AAC-2-1	ENT:c17c36c618b44e3b9f092b0981012fe9	exact	r28 / RNAcentral GTRNADB	database_stated	yes	
-tRNA-Val-AAC-2-1	ENT:c17c36c618b44e3b9f092b0981012fe9	fuzzy F1	hgnc / HGNC (TRV-AAC2-1)	database_stated	yes	RNA, transfer
-tRNA-Val-AAC-2-1	ENT:c17c36c618b44e3b9f092b0981012fe9	exact	pilot_v1 / GtRNAdb hg38 FASTA	database_stated	yes	
 tRNA-Val-AAC-2-1	LOC:GRCh38:chr5:181188415-181188488:-	exact	pilot_v1 / GtRNAdb hg38 BED	database_stated	yes	
 trna6_TrpCCA_12	LOC:GRCh38:chr12:98504251-98504323:+	exact	pilot_v1 / MINTmap v1 locus label	calculated_by_exact_sequence_match	yes	
 trnalookalike6_SerTGA_1	LOC:GRCh38:chr1:632616-632685:-	exact	pilot_v1 / MINTmap GRCh37 locus mapped to GRCh38 by Ensembl REST	database_stated	yes	
-vU1.18	ENT:8299ad398446f4b10c7b61ccc304b6b9	fuzzy F1	hgnc / HGNC (RNVU1-18)	database_stated	yes	RNA, small nuclear
-vU1.18	LOC:GRCh38:chr1:143729406-143729570:-	fuzzy F1	v49 / HGNC (RNVU1-18) -> GENCODE	database_stated	yes	RNA, small nuclear
