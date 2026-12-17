@@ -93,7 +93,8 @@ CREATE TABLE edges (
     edge_id INTEGER PRIMARY KEY,
     from_node_pk INTEGER NOT NULL REFERENCES nodes(node_pk) ON DELETE CASCADE,
     edge_type TEXT NOT NULL CHECK(edge_type IN (
-        'located_at','derived_from','overlaps','member_of','contained_in','associated_with_class'
+        'located_at','derived_from','overlaps','contains','subsequence_of',
+        'member_of','contained_in','associated_with_class'
     )),
     to_node_pk INTEGER NOT NULL REFERENCES nodes(node_pk) ON DELETE CASCADE,
     created_release TEXT NOT NULL REFERENCES graph_releases(release_id),

@@ -1,54 +1,92 @@
-const select = document.querySelector('#querySelect');
+const input = document.querySelector('#queryInput');
 const button = document.querySelector('#searchButton');
 const graphEl = document.querySelector('#graph');
 let current = null;
 let cy = null;
+let pilotQueries = [];
+let summaryGroups = {};
 
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 async function getJSON(url){ const response=await fetch(url); if(!response.ok) throw new Error(await response.text()); return response.json(); }
 
 async function init(){
-  const queries=await getJSON('/api/pilot/queries');
-  select.innerHTML=queries.map(q=>`<option value="${esc(q.query_id)}">${esc(q.pilot_code)} — ${esc(q.query_id)}</option>`).join('');
-  setupDropdown(queries);
-  button.addEventListener('click',runQuery); select.addEventListener('change',()=>{ syncDropdown(); runQuery(); });
+  pilotQueries = await getJSON('/api/pilot/queries');
+  setupDropdown();
+  input.value = pilotQueries[0]?.query_id || 'hsa-miR-21-5p';
+  button.addEventListener('click',()=>runQuery(input.value));
+  input.addEventListener('keydown',ev=>{ if(ev.key==='Enter'){ ev.preventDefault(); closeMenu(); runQuery(input.value); } });
   setupToolbar();
-  await runQuery();
+  await runQuery(input.value);
 }
 
-function setupDropdown(queries){
-  const wrap=document.querySelector('#queryDropdown');
-  const trigger=document.querySelector('#dropdownTrigger');
-  const menu=document.querySelector('#dropdownMenu');
-  menu.innerHTML=queries.map(q=>`<button type="button" class="dropdown-item" role="option" data-value="${esc(q.query_id)}"><span class="dropdown-code">${esc(q.pilot_code)}</span><span>${esc(q.query_id)}</span></button>`).join('');
-  const setOpen=open=>{ wrap.classList.toggle('open',open); menu.hidden=!open; trigger.setAttribute('aria-expanded',String(open)); };
-  trigger.addEventListener('click',()=>setOpen(menu.hidden));
+const wrap = document.querySelector('#queryDropdown');
+const trigger = document.querySelector('#dropdownTrigger');
+const menu = document.querySelector('#dropdownMenu');
+const setOpen = open => { wrap.classList.toggle('open',open); menu.hidden=!open; trigger.setAttribute('aria-expanded',String(open)); };
+const closeMenu = () => setOpen(false);
+
+function renderPresetMenu(items, title='Pilot presets'){
+  const header = title ? `<div class="dropdown-section">${esc(title)}</div>` : '';
+  menu.innerHTML = header + items.map(q=>{
+    const code = q.pilot_code ? `<span class="dropdown-code">${esc(q.pilot_code)}</span>` : '';
+    const active = q.query_id === input.value.trim() ? ' active' : '';
+    return `<button type="button" class="dropdown-item${active}" role="option" data-value="${esc(q.query_id)}">${code}<span>${esc(q.query_id)}</span></button>`;
+  }).join('');
+}
+
+function setupDropdown(){
+  renderPresetMenu(pilotQueries);
+  trigger.addEventListener('click',()=>{
+    if(menu.hidden){ renderPresetMenu(pilotQueries); setOpen(true); } else { setOpen(false); }
+  });
+  let timer = null;
+  input.addEventListener('input',()=>{
+    clearTimeout(timer);
+    const q = input.value.trim();
+    if(!q){ renderPresetMenu(pilotQueries); setOpen(true); return; }
+    timer = setTimeout(async()=>{
+      try{
+        const hits = await getJSON(`/api/aliases/suggest?q=${encodeURIComponent(q)}&limit=18`);
+        if(hits.length){
+          renderPresetMenu(hits.map(h=>({query_id:h.alias_text})), 'Matching names & aliases');
+          setOpen(true);
+        } else {
+          setOpen(false);
+        }
+      }catch{}
+    }, 140);
+  });
   menu.addEventListener('click',ev=>{
     const item=ev.target.closest('.dropdown-item'); if(!item) return;
-    select.value=item.dataset.value; syncDropdown(); setOpen(false); runQuery();
+    input.value=item.dataset.value; setOpen(false); runQuery(input.value);
   });
   document.addEventListener('click',ev=>{ if(!wrap.contains(ev.target)) setOpen(false); });
   document.addEventListener('keydown',ev=>{ if(ev.key==='Escape') setOpen(false); });
-  syncDropdown();
 }
 
-function syncDropdown(){
-  const opt=select.selectedOptions[0];
-  document.querySelector('#dropdownLabel').textContent=opt?opt.textContent:'';
-  document.querySelectorAll('#dropdownMenu .dropdown-item').forEach(el=>el.classList.toggle('active',el.dataset.value===select.value));
-}
-
-async function runQuery(){
-  current=await getJSON(`/api/query/${encodeURIComponent(select.value)}`);
-  document.querySelector('#testCase').textContent=`Expected type: ${current.query.expected_rna_class}`;
+async function runQuery(rawId){
+  const qid = (rawId ?? input.value).trim();
+  if(!qid) return;
+  input.value = qid;
+  try{
+    current=await getJSON(`/api/query/${encodeURIComponent(qid)}`);
+  }catch(err){
+    const box=document.querySelector('#warnings'); box.hidden=false;
+    box.innerHTML=`<p>No matching RNA name, alias, or accession found for “${esc(qid)}”.</p>`;
+    return;
+  }
+  const typeLabel = current.query.expected_rna_class ? `Expected type: ${current.query.expected_rna_class}` : 'Arbitrary alias lookup';
+  document.querySelector('#testCase').textContent = current.query.pilot_code && current.query.pilot_code !== 'CUSTOM'
+    ? `${current.query.pilot_code} · ${typeLabel}` : typeLabel;
   renderStatuses(); renderWarnings(); renderGraph(); renderEdges();
 }
 
 function renderStatuses(){
   document.querySelector('#statusCards').innerHTML=current.resolution_by_level.map(r=>`
     <article class="status-card"><h3>${esc(r.resolution_level)}</h3><div class="status-value">
-    <span class="badge ${esc(r.resolution_status)}">${esc(r.resolution_status)}</span><strong>${r.candidate_count}</strong></div>
-    <small class="muted">${esc(r.match_type)}</small></article>`).join('');
+    <span class="badge ${esc(r.resolution_status)}">${esc(r.resolution_status.replace(/_/g,' '))}</span><strong>${r.candidate_count}</strong></div>
+    <small class="muted">${esc(r.match_type)}</small>
+    ${r.summary?`<small class="status-summary">${esc(r.summary)}</small>`:''}</article>`).join('');
 }
 
 function renderWarnings(){
@@ -73,6 +111,7 @@ function evidenceKind(edge){
 function formatInt(n){ return Number(n).toLocaleString('en-US'); }
 
 function nodeLabel(n){
+  if(n._summaryTitle) return n._summaryTitle;
   const d=n.details||{};
   if(n.node_type==='locus' && d.chromosome){
     let chr=String(d.chromosome);
@@ -86,35 +125,32 @@ function nodeLabel(n){
 }
 
 function edgeLabel(e){
-  if(e.edge_type==='derived_from'){
+  if(e.edge_type==='derived_from' || e.edge_type==='subsequence_of'){
     const d=(e.evidence.find(x=>x.details&&x.details.fragment_start)||{}).details;
-    if(d) return `derived_from · ${d.fragment_start}–${d.fragment_end}${d.cca_required==='yes'?' +CCA':''}`;
+    if(d) return `${e.edge_type} · ${d.fragment_start}–${d.fragment_end}${d.cca_required==='yes'?' +CCA':''}`;
   }
   return e.edge_type;
 }
 
-/* Rank nodes into columns: base column by type, plus depth along same-type chains
-   (mature → precursor, tRF → parent tRNA, tRNA:Gly-GCC → tRNA:Gly). */
-function computeColumns(nodes, edges, nameTargets){
+function computeColumns(nodes, edges){
   const byId=Object.fromEntries(nodes.map(n=>[n.node_id,n]));
   const depth={}; nodes.forEach(n=>depth[n.node_id]=0);
-  const sameType=edges.filter(e=>byId[e.from_node]&&byId[e.to_node]&&byId[e.from_node].node_type===byId[e.to_node].node_type&&e.edge_type!=='overlaps');
+  const sameType=edges.filter(e=>byId[e.from_node]&&byId[e.to_node]&&byId[e.from_node].node_type===byId[e.to_node].node_type&&e.edge_type!=='overlaps'&&e.edge_type!=='contains');
   for(let i=0;i<nodes.length;i++){
     let changed=false;
     sameType.forEach(e=>{ if(depth[e.to_node]<depth[e.from_node]+1){ depth[e.to_node]=depth[e.from_node]+1; changed=true; } });
     if(!changed) break;
   }
-  // Entities reached only as parents should not sit left of the direct answer.
   const cols=[]; const key=n=>`${n.node_type}:${depth[n.node_id]}`;
   TYPE_ORDER.forEach(t=>{
     const depths=[...new Set(nodes.filter(n=>n.node_type===t).map(n=>depth[n.node_id]))].sort((a,b)=>a-b);
     depths.forEach(d=>cols.push(`${t}:${d}`));
   });
-  return {cols:['name:0',...cols.filter(c=>!c.startsWith('name'))], key};
+  return {cols:['name:0',...cols.filter(c=>!c.startsWith('name'))], key, depth};
 }
 
 function layout(nodes, edges, nameTargets){
-  const {cols,key}=computeColumns(nodes,edges,nameTargets);
+  const {cols,key,depth}=computeColumns(nodes,edges);
   const columns=Object.fromEntries(cols.map(c=>[c,[]]));
   columns['name:0']=['__name__'];
   nodes.forEach(n=>columns[key(n)].push(n.node_id));
@@ -124,7 +160,6 @@ function layout(nodes, edges, nameTargets){
   nameTargets.forEach(t=>link('__name__',t));
 
   const rowGap=78, colGap=260, pos={};
-  // Barycentric ordering: each column is sorted by the mean row of already-placed neighbours.
   cols.forEach((c,ci)=>{
     const list=columns[c];
     if(ci>0){
@@ -134,7 +169,7 @@ function layout(nodes, edges, nameTargets){
     list.forEach((id,i)=>{ pos[id]={x:ci*colGap, y:(i-(list.length-1)/2)*rowGap}; });
   });
   const maxRows=Math.max(...cols.map(c=>columns[c].length));
-  return {pos, cols, columns, maxRows, colGap, rowGap};
+  return {pos, cols, columns, maxRows, colGap, rowGap, depth};
 }
 
 function cyStyle(){
@@ -179,7 +214,9 @@ function cyStyle(){
     {selector:'edge.located_at', style:{'line-color':'#b86522','target-arrow-color':'#b86522'}},
     {selector:'edge.member_of', style:{'line-color':'#8b4fd1','target-arrow-color':'#8b4fd1'}},
     {selector:'edge.derived_from', style:{'line-color':'#3b82f6','target-arrow-color':'#3b82f6','width':2.2}},
+    {selector:'edge.contains', style:{'line-color':'#eab308','target-arrow-color':'#eab308','curve-style':'unbundled-bezier','control-point-distances':[-30],'control-point-weights':[0.5]}},
     {selector:'edge.overlaps', style:{'line-color':'#8a7f76','target-arrow-shape':'none','curve-style':'unbundled-bezier','control-point-distances':[-34],'control-point-weights':[0.5]}},
+    {selector:'edge.subsequence_of', style:{'line-color':'#38bdf8','target-arrow-color':'#38bdf8','curve-style':'unbundled-bezier','control-point-distances':[30],'control-point-weights':[0.5]}},
     {selector:'edge.names', style:{'line-color':'#e07a24','target-arrow-color':'#e07a24','width':2,'line-style':'solid'}},
     {selector:'edge.skip', style:{'curve-style':'unbundled-bezier','control-point-distances':'data(arc)','control-point-weights':[0.5]}},
     {selector:'.faded', style:{'opacity':0.15}},
@@ -204,18 +241,73 @@ function cyStyle(){
   return s;
 }
 
+function collapseLargeFanouts(rawNodes, rawEdges, candidateIds, nameTargets){
+  summaryGroups = {};
+  const byId = Object.fromEntries(rawNodes.map(n=>[n.node_id,n]));
+  const entityCandidates = rawNodes.filter(n=>n.node_type==='entity'&&candidateIds.has(n.node_id));
+
+  // Case 1: Descriptive query (e.g. T3' 5'-tRF-Gly-GCC) with > 10 candidate entities
+  if(entityCandidates.length > 10){
+    const keepIds = new Set(rawNodes.filter(n=>n.node_type!=='entity').map(n=>n.node_id));
+    const sumId = '__summary_candidates__';
+    const sumNode = {node_id:sumId, node_type:'entity', canonical_label:`${entityCandidates.length} matching entities`, _summaryTitle:`${entityCandidates.length} matching entities\nclick to inspect list`, details:{count:entityCandidates.length}, accessions:[], aliases:[]};
+    summaryGroups[sumId] = {title:`${entityCandidates.length} matching candidate entities`, items:entityCandidates};
+    const nodes = [sumNode, ...rawNodes.filter(n=>keepIds.has(n.node_id))];
+    const edges = [];
+    const seen = new Set();
+    rawEdges.forEach(e=>{
+      const f = byId[e.from_node]?.node_type==='entity' ? sumId : e.from_node;
+      const t = byId[e.to_node]?.node_type==='entity' ? sumId : e.to_node;
+      const k = `${f}|${e.edge_type}|${t}`;
+      if(f!==t && !seen.has(k)){ seen.add(k); edges.push({...e, from_node:f, to_node:t}); }
+    });
+    return {nodes, edges, nameTargets:[sumId, ...nameTargets.filter(t=>keepIds.has(t))]};
+  }
+
+  // Case 2: Reverse derived_from products (e.g. T8 parent tRNA with many derived tRFs)
+  const reverseProducts = rawEdges.filter(e=>e.edge_type==='derived_from'&&candidateIds.has(e.to_node)&&!candidateIds.has(e.from_node)).map(e=>e.from_node);
+  const revUnique = [...new Set(reverseProducts)];
+  if(revUnique.length > 8){
+    const hideSet = new Set(revUnique);
+    const sumId = '__summary_products__';
+    const prodNodes = revUnique.map(id=>byId[id]).filter(Boolean);
+    const sumNode = {node_id:sumId, node_type:'entity', canonical_label:`${prodNodes.length} derived tRFs`, _summaryTitle:`${prodNodes.length} derived fragments\nclick to inspect list`, details:{count:prodNodes.length}, accessions:[], aliases:[]};
+    summaryGroups[sumId] = {title:`${prodNodes.length} derived fragments from this RNA`, items:prodNodes};
+    const nodes = [sumNode, ...rawNodes.filter(n=>!hideSet.has(n.node_id))];
+    const edges = [];
+    const seen = new Set();
+    rawEdges.forEach(e=>{
+      if(hideSet.has(e.from_node) && e.edge_type!=='derived_from') return;
+      const f = hideSet.has(e.from_node) ? sumId : e.from_node;
+      const t = e.to_node;
+      const k = `${f}|${e.edge_type}|${t}`;
+      if(!seen.has(k)){ seen.add(k); edges.push({...e, from_node:f, to_node:t}); }
+    });
+    return {nodes, edges, nameTargets};
+  }
+
+  return {nodes:rawNodes, edges:rawEdges, nameTargets};
+}
+
 function renderGraph(){
-  const nodes=current.nodes; const byId=Object.fromEntries(nodes.map(n=>[n.node_id,n]));
   const candidates=current.candidates||[];
   const candidateIds=new Set(candidates.map(c=>c.node_id));
   const ambiguousLevels=new Set(current.resolution_by_level.filter(r=>r.resolution_status==='ambiguous').map(r=>r.resolution_level));
   const ambiguousIds=new Set(candidates.filter(c=>ambiguousLevels.has(c.resolution_level)).map(c=>c.node_id));
-  let nameTargets=candidates.filter(c=>c.direct_match&&byId[c.node_id]).map(c=>c.node_id);
-  if(!nameTargets.length) nameTargets=candidates.filter(c=>c.resolution_level==='entity'&&byId[c.node_id]).map(c=>c.node_id);
-  if(!nameTargets.length) nameTargets=candidates.filter(c=>byId[c.node_id]).map(c=>c.node_id).slice(0,1);
-  nameTargets=[...new Set(nameTargets)];
 
-  const edges=current.edges.filter(e=>byId[e.from_node]&&byId[e.to_node]);
+  const rawById=Object.fromEntries(current.nodes.map(n=>[n.node_id,n]));
+  let rawTargets=candidates.filter(c=>c.direct_match&&rawById[c.node_id]).map(c=>c.node_id);
+  if(!rawTargets.length) rawTargets=candidates.filter(c=>c.resolution_level==='entity'&&rawById[c.node_id]).map(c=>c.node_id);
+  if(!rawTargets.length) rawTargets=candidates.filter(c=>rawById[c.node_id]).map(c=>c.node_id).slice(0,1);
+  rawTargets=[...new Set(rawTargets)];
+
+  const rawEdges=current.edges.filter(e=>rawById[e.from_node]&&rawById[e.to_node]);
+  const collapsed = collapseLargeFanouts(current.nodes, rawEdges, candidateIds, rawTargets);
+  const nodes = collapsed.nodes;
+  const edges = collapsed.edges;
+  const nameTargets = collapsed.nameTargets;
+  const byId=Object.fromEntries(nodes.map(n=>[n.node_id,n]));
+
   const L=layout(nodes,edges,nameTargets);
   const colIndex={}; L.cols.forEach((c,i)=>L.columns[c].forEach(id=>colIndex[id]=i));
 
@@ -226,17 +318,28 @@ function renderGraph(){
   const matchType=(current.resolution_by_level.find(r=>r.resolution_level==='entity')||{}).match_type;
   els.push({group:'nodes',data:{id:'__name__',label:`“${current.query.query_id}”\nqueried name`,kind:'name',matchType},position:L.pos['__name__'],classes:'name',grabbable:true});
   nodes.forEach(n=>{
-    const isCand=candidateIds.has(n.node_id);
+    const isCand = candidateIds.has(n.node_id) || n.node_id==='__summary_candidates__';
     const cls=[n.node_type, isCand?'candidate':'context', ambiguousIds.has(n.node_id)?'ambiguous':''].join(' ');
-    const sub=isCand?`${n.node_type} · primary`:`${n.node_type} · context`;
-    els.push({group:'nodes',data:{id:n.node_id,label:`${nodeLabel(n)}\n${sub}`,kind:n.node_type},position:L.pos[n.node_id],classes:cls});
+    const sub=n._summaryTitle ? '' : (isCand?`${n.node_type} · primary`:`${n.node_type} · context`);
+    const labelText = n._summaryTitle || `${nodeLabel(n)}\n${sub}`;
+    els.push({group:'nodes',data:{id:n.node_id,label:labelText,kind:n.node_type},position:L.pos[n.node_id],classes:cls});
   });
-  // Column headings travel with pan/zoom.
+
+  // Determine entity column labels cleanly (handles reverse derived_from products like M3)
+  const candEntDepths = nodes.filter(n=>n.node_type==='entity'&&candidateIds.has(n.node_id)).map(n=>L.depth[n.node_id]);
+  const primaryEntDepth = candEntDepths.length ? Math.max(...candEntDepths) : 0;
+
   const topY=Math.min(...Object.values(L.pos).map(p=>p.y))-56;
   L.cols.forEach((c,i)=>{
-    const [type,depth]=c.split(':');
+    const [type,depthStr]=c.split(':');
+    const depthNum=Number(depthStr);
     let title=COLUMN_TITLES[type];
-    if(Number(depth)>0) title = type==='entity' ? 'Source entity' : `${COLUMN_TITLES[type]} (parent)`;
+    if(type==='entity'){
+      if(depthNum < primaryEntDepth) title='Derived product';
+      else if(depthNum > primaryEntDepth) title='Source entity';
+    } else if(depthNum>0){
+      title=`${COLUMN_TITLES[type]} (parent)`;
+    }
     els.push({group:'nodes',data:{id:`__head_${c}`,label:title},position:{x:i*L.colGap,y:topY},classes:'colhead',grabbable:false,selectable:false});
   });
   nameTargets.forEach(t=>els.push({group:'edges',data:{id:`name->${t}`,source:'__name__',target:t,label:matchType&&matchType!=='exact'?`name · ${matchType}`:'name'},classes:'names'}));
@@ -246,7 +349,7 @@ function renderGraph(){
     const cls=[e.edge_type, evidenceKind(e), span>1?'skip':''].join(' ');
     const dy=(L.pos[e.to_node]?.y??0)-(L.pos[e.from_node]?.y??0);
     const arc=span>1 ? [ (dy>=0?-1:1)*(46+span*18) ] : [0];
-    els.push({group:'edges',data:{id:`e${e.edge_id}`,source:e.from_node,target:e.to_node,label:edgeLabel(e),edge:e.edge_id,arc},classes:cls+(sameCol&&e.edge_type!=='overlaps'?' skip':'')});
+    els.push({group:'edges',data:{id:`e${e.edge_id}`,source:e.from_node,target:e.to_node,label:edgeLabel(e),edge:e.edge_id,arc},classes:cls+(sameCol&&!['overlaps','contains','subsequence_of'].includes(e.edge_type)?' skip':'')});
   });
 
   if(!cy){
@@ -259,7 +362,6 @@ function renderGraph(){
   cy.fit(cy.elements(), 36);
   if(cy.zoom()>1.15){ cy.zoom(1.15); cy.center(); }
 
-  // Staggered entrance, column by column.
   cy.nodes().style('opacity',0);
   cy.edges().style('opacity',0);
   cy.nodes().forEach(n=>{
@@ -275,6 +377,14 @@ function renderGraph(){
 }
 
 function selectNode(id){
+  if(summaryGroups[id]){
+    cy.nodes().removeClass('selected'); cy.getElementById(id).addClass('selected');
+    const grp = summaryGroups[id];
+    const itemsHtml = grp.items.map(n=>`<div class="summary-item"><button type="button" class="summary-link" data-q="${esc(n.canonical_label||n.node_id)}">${esc(n.canonical_label||n.node_id)}</button><span class="cell-id">${esc(n.node_id)}</span></div>`).join('');
+    document.querySelector('#nodeDetail').innerHTML=`<div class="node-type-chip entity">summary</div><h3>${esc(grp.title)}</h3><div class="summary-list">${itemsHtml}</div>`;
+    document.querySelectorAll('.summary-link').forEach(btn=>btn.addEventListener('click',()=>runQuery(btn.dataset.q)));
+    return;
+  }
   const node=current.nodes.find(n=>n.node_id===id); if(!node) return;
   cy.nodes().removeClass('selected'); cy.getElementById(id).addClass('selected');
   showNode(node);

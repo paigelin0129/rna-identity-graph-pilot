@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="/static/styles.css?v=10">
+  <link rel="stylesheet" href="/static/styles.css?v=11">
 </head>
 <body>
   <header>
@@ -18,13 +18,13 @@
 
   <main>
     <section class="search-panel">
-      <label for="querySelect">Pilot query ID</label>
+      <label for="queryInput">Query RNA name, alias, or accession (or pick a Pilot preset)</label>
       <div class="search-row">
-        <select id="querySelect" class="sr-only" tabindex="-1" aria-hidden="true"></select>
         <div id="queryDropdown" class="query-dropdown">
-          <button type="button" id="dropdownTrigger" class="dropdown-trigger" aria-haspopup="listbox" aria-expanded="false">
-            <span id="dropdownLabel">Loading…</span><span class="dropdown-caret">▾</span>
-          </button>
+          <div class="search-input-wrap">
+            <input id="queryInput" type="text" autocomplete="off" spellcheck="false" placeholder="e.g. hsa-miR-21-5p, RNU1-2, U17A, NR_004430, 5'-tRF-Gly-GCC…">
+            <button type="button" id="dropdownTrigger" class="dropdown-caret-btn" aria-haspopup="listbox" aria-expanded="false" title="Browse Pilot presets">▾</button>
+          </div>
           <div id="dropdownMenu" class="dropdown-menu" role="listbox" hidden></div>
         </div>
         <button id="searchButton">Search</button>
@@ -52,7 +52,8 @@
           </div>
           <div class="edge-legend">
             <span><i class="e-located"></i>located_at</span><span><i class="e-member"></i>member_of</span>
-            <span><i class="e-derived"></i>derived_from</span><span><i class="e-overlaps"></i>overlaps</span>
+            <span><i class="e-derived"></i>derived_from</span><span><i class="e-contains"></i>contains</span>
+            <span><i class="e-overlaps"></i>overlaps</span><span><i class="e-subseq"></i>subsequence_of</span>
           </div>
           <div class="graph-hint">Scroll to zoom · drag to pan · hover to trace · click for details</div>
         </div>
@@ -97,7 +98,7 @@
     </footer>
   </main>
   <script src="/static/vendor/cytoscape.min.js?v=3.30.2"></script>
-  <script src="/static/app.js?v=22"></script>
+  <script src="/static/app.js?v=23"></script>
 </body>
 </html>
 
